@@ -1,5 +1,6 @@
 
-A distribution belongs to the exponential family if its PDF (for continuous distribution) or PMF (discrete distribution) can be written in the following form:
+### Exponential Family of Distribution ###
+A distribution belongs to the exponential family of distribution if its PDF (for continuous distribution) or PMF (discrete distribution) can be written in the following form:
 
 $$
 \begin{alignat*}{4}
