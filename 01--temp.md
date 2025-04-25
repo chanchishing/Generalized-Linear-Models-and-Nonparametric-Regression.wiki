@@ -1,3 +1,17 @@
+### Generalized Linear Model (GLM) ###
+A Generalized Linear Model (GLM) is make up of :
+
+- a random response component belongs to the ***Exponential Family Distribution***
+
+- a systematic component consists of a linear combination of discrete or continuous predictors, and fixed parameters.
+ 
+- a link function connects the random response to the linear combination of predictor variables.
+
+
+
+
+
+
 
 ### Exponential Family of Distribution ###
 A random variable $Y$ belongs to the exponential family of distribution if its PDF (for continuous distribution) or PMF (discrete distribution) can be written in the following form:
