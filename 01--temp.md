@@ -7,11 +7,8 @@ A Generalized Linear Model (GLM) is make up of :
  
 - a link function connects the random response to the linear combination of predictor variables.
 
-
-
-
-
-
+<br>
+<br>
 
 ### Exponential Family of Distribution ###
 A random variable $Y$ belongs to the exponential family of distribution if its PDF (for continuous distribution) or PMF (discrete distribution) can be written in the following form:
