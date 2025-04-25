@@ -1,11 +1,23 @@
 ### Generalized Linear Model (GLM) ###
 A Generalized Linear Model (GLM) is make up of :
 
-- a random response component belongs to the ***Exponential Family Distribution***
+- a random response component belongs to the ***Exponential Family Distribution*** deonted as $Y$
 
-- a systematic component consists of a linear combination of discrete or continuous predictors, and fixed parameters.
+- a systematic component consists of a linear combination of discrete or continuous predictors, and fixed parameters.  The systematic component, $\eta$, is represented as 
+
+$$
+\begin{alignat*}{4}
+&& \eta &= \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \cdots + \beta_p x_p&&\\
+&& &\text{where} &&\\
+&& &\text{we have $p$ number of predictors} &&\\
+&& &\text{the $x s$ are the predictors of the responses} &&\\
+&& &\text{the $\beta s$ are the linear parameters of the GLM} &&\\
+\end{alignat*}
+$$ 
  
 - a link function connects the random response to the linear combination of predictor variables.
+
+In GLM we think that we have some linear combination of predictors and parameter values and we think that that linear combination can explain variability in the random response component, it's just that we might need to take some link function of this linear combination in order to properly relate it to the response. 
 
 <br>
 <br>
@@ -15,8 +27,8 @@ A random variable $Y$ belongs to the exponential family of distribution if its P
 
 $$
 \begin{alignat*}{4}
-&&f(y; \theta,\phi ) &= \exp \left\\{( \frac{y \cdot \theta - b(\theta)}  {a(\phi)} + c(y, \phi\)\right\\} &&\\
-&& &\text{where\} &&\\
+&&f(y; \theta,\phi ) &= \exp \left\\{( \frac{y \theta - b(\theta)}  {a(\phi)} + c(y, \phi\)\right\\} &&\\
+&& &\text{where} &&\\
 && &\text{$y$ is the response variable \} &&\\
 && &\text{$\theta$ is called the canonical (natural) parameter of the distribution which represent the location of the distribution} &&\\
 && &\text{$\phi$ is called the dispersion parameter which represent the scale of the distribution} &&\\
