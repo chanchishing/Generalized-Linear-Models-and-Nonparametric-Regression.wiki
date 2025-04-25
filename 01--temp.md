@@ -10,7 +10,7 @@ A Generalized Linear Model (GLM) is make up of :
 <br>
 <br>
 
-### Exponential Family of Distribution ###
+### Exponential Family Distribution ###
 A random variable $Y$ belongs to the exponential family of distribution if its PDF (for continuous distribution) or PMF (discrete distribution) can be written in the following form:
 
 $$
