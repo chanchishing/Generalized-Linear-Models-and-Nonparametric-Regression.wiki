@@ -46,5 +46,6 @@ $$
 &&           &= exp\left\\{ln\left\\{{n \choose y}p^y(1-p)^{n-y} \right\\}\right\\} && \text{Take log and then apply $exp()$ on PMF,}\\
 &&           &                                                                      && \text{$exp(ln(x))=x$, nothing changed}\\
 &&           &= exp\left\\{ln{n \choose y} + y~ln(p) + (n-y)~ln(1-p) \right\\} && \\
+&&           &= exp\left\\{ln{n \choose y} + y~ln(p) - y~ln(1-p) + n~ln(1-p) \right\\} && \\
 \end{alignat*}
 $$ 
