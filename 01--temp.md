@@ -27,7 +27,7 @@ A random variable $Y$ belongs to the exponential family of distribution if its P
 
 $$
 \begin{alignat*}{4}
-&&f(y; \theta,\phi ) &= \exp \left\\{( \frac{y\ \theta - b(\theta)}  {a(\phi)} + c(y, \phi\)\right\\} &&\\
+&&f(y; \theta,\phi ) &= \exp \left\\{ \frac{y\ \theta - b(\theta)}  {a(\phi)} + c(y, \phi\)\right\\} &&\\
 && &\text{where} &&\\
 && &\text{$y$ is the response variable \} &&\\
 && &\text{$\theta$ is called the canonical (natural) parameter of the distribution which represent the location of the distribution} &&\\
