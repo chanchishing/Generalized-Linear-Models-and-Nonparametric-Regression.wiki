@@ -4,7 +4,7 @@ The Binomial Regression is a case of GLM and its GLM components are as follow
 
 ***The Random Component***
 
-Each $Y_i$ is a independent realization of binomial distribution
+Each $Y_i$ is a independent realization of binomial distribution of $n_i$ trails to get a success and $p_i$ being the probability of success.
 
 $$
 \begin{alignat*}{4}
@@ -16,6 +16,6 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& \eta &= \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \cdots + \beta_p x_p&&\\
+&& \eta_i &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p}&&\text{where $p$ is the number of predictors}\\
 \end{alignat*}
 $$ 
