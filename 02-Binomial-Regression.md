@@ -25,4 +25,4 @@ $$
 
 ***The link Function***
 
-Usually in GKM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  However, in the context of Binomial Distribution, we are usually more interested in estimation the probability of success $p$ more than the number of trial to get sucess.
+Usually in GKM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  In the context of Binomial Distribution, $E(Y)$ means the expected no. of trails to get a success which is equal to $np$. However, we are usually more interested in estimation the probability of success $p$ more than the number of trial to get success.
