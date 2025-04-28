@@ -38,11 +38,11 @@ $$
 \end{alignat*}
 $$ 
 
-### Example: Binominal Distribution is an Exponential Family Distribution ###
+### Example: Binomial Distribution is an Exponential Family Distribution ###
 
 $$
 \begin{alignat*}{4}
-&&P(Y=y;n,p) &= {n \choose y}p^y(1-p)^{n-y} && \text{PMF of Binominal Distribution}\\
+&&P(Y=y;n,p) &= {n \choose y}p^y(1-p)^{n-y} && \text{PMF of Binomial Distribution}\\
 &&           &= exp\left\\{ln\left\\{{n \choose y}p^y(1-p)^{n-y} \right\\}\right\\} && \text{Take log and then apply $exp()$ on PMF,}\\
 &&           &                                                                      && \text{$exp(ln(x))=x$, nothing changed}\\
 \end{alignat*}
