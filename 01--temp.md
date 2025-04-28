@@ -38,3 +38,10 @@ $$
 \end{alignat*}
 $$ 
 
+### Example: Binominal Distribution is an Exponential Family Distribution ###
+
+$$
+\begin{alignat*}{4}
+&&P(Y=y;n,p) &= {n \choose y}p^y(1-p)^{n-y} && \text{PMF of Binominal Distribution}\\
+\end{alignat*}
+$$ 
