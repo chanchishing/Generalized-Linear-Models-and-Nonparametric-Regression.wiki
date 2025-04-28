@@ -50,7 +50,11 @@ $$
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(\frac {p} {1-p}) + n\ ln(1-p) \right\\} && \\
 &&           &= exp\left\\{y\ ln(\frac {p} {1-p}) + n\ ln(1-p) + ln{n \choose y} \right\\} && \\
 &&           &= exp\left\\{y\ \theta + n\ ln(1-p) + ln{n \choose y} \right\\} && \text{Let $\theta=ln(\frac {p} {1-p})$}\\
-&&           &= exp\left\\{y\ \theta + n\ ln(1-\frac{e^{\theta}}{1+e^{\theta}}) + ln{n \choose y} \right\\} && \text{$\because \theta=ln(\frac {p} {1-p}) \Rightarrow e^\theta = \frac{p}{1-p}$}\\
+&&           &= exp\left\\{y\ \theta + n\ ln(1-\frac{e^\theta}{1+e^\theta}) + ln{n \choose y} \right\\} && \text{$\because \theta=ln(\frac {p} {1-p}) \Rightarrow e^\theta = \frac{p}{1-p}$}\\
 &&           &                                                                && \text{$\ \Rightarrow p=\frac{e^\theta}{1+e^\theta}$}\\
+&&           &= exp\left\\{y\ \theta + n\ ln(\frac{1+e^\theta}{1+e^\theta}-\frac{e^\theta}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
+&&           &= exp\left\\{y\ \theta + n\ ln(\frac{1}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
+&&           &= exp\left\\{y\ \theta - n\ ln(1+e^\theta) + ln{n \choose y} \right\\} && \\
+&&           &= exp\left\\{y\ \theta + b(\theta) + ln{n \choose y} \right\\} && \text{Let $b(\theta)=-n \ ln(1+e^theta)$}\\\\
 \end{alignat*}
 $$ 
