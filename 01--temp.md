@@ -55,6 +55,8 @@ $$
 &&           &= exp\left\\{y\ \theta + n\ ln(\frac{1+e^\theta}{1+e^\theta}-\frac{e^\theta}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
 &&           &= exp\left\\{y\ \theta + n\ ln(\frac{1}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
 &&           &= exp\left\\{y\ \theta - n\ ln(1+e^\theta) + ln{n \choose y} \right\\} && \\
-&&           &= exp\left\\{y\ \theta - b(\theta) + ln{n \choose y} \right\\} && \text{Let $b(\theta)=n \ ln(1+e^\theta)$, note it is not dependent on $\phi$}\\\\
+&&           &= exp\left\\{y\ \theta - b(\theta) + ln{n \choose y} \right\\} && \text{Let $b(\theta)=n \ ln(1+e^\theta)$, note it does not depend on $\phi$}\\
+&&           &= exp\left\\{\frac{y\ \theta - b(\theta)} {a(\phi)} + ln{n \choose y} \right\\} && \text{Let $a(\phi)=1 $, note it does not depend on $\theta$}\\
+&&           &= exp\left\\{\frac{y\ \theta - b(\theta)} {a(\phi)} + c(y,\phi) \right\\} && \text{Let $c(y,\phi)= ln{n \choose y}$, note it does not depend on $\theta$}\\
 \end{alignat*}
 $$ 
