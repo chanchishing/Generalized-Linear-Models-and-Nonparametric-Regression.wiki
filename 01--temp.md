@@ -48,5 +48,6 @@ $$
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(p) + (n-y)\ ln(1-p) \right\\} && \\
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(p) - y\ ln(1-p) + n\ ln(1-p) \right\\} && \\
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(\frac {p} {1-p}) + n\ ln(1-p) \right\\} && \\
+&&           &= exp\left\\{y\ ln(\frac {p} {1-p}) + n\ ln(1-p) + ln{n \choose y} \right\\} && \\
 \end{alignat*}
 $$ 
