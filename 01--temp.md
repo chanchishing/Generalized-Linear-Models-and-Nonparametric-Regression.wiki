@@ -32,9 +32,9 @@ $$
 && &\text{$y$ is the response variable \} &&\\
 && &\text{$\theta$ is called the canonical (natural) parameter of the distribution which represent the location of the distribution} &&\\
 && &\text{$\phi$ is called the dispersion parameter which represent the scale of the distribution} &&\\
-&& &\text{$a(\phi)$ is some function that does not depend on $\theta$ and $y$} &&\\
-&& &\text{$b(\theta)$ is some function that does not depend on $\phi$ and $y$} &&\\
-&& &\text{$c(y,\phi)$ is some function that does not depend on $\theta$} &&\\
+&& &\text{$a(\phi)$ is some function that depends on $\phi$ and other variables but it does not depend on $\theta$ and $y$} &&\\
+&& &\text{$b(\theta)$ is some function that depends on $\theta$ and other variables but it does not depend on $\phi$ and $y$} &&\\
+&& &\text{$c(y,\phi)$ is some function that depends on $y$, $\phi$ and other variables but it does not depend on $\theta$} &&\\
 \end{alignat*}
 $$ 
 
