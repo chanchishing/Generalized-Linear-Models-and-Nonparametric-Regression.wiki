@@ -14,6 +14,7 @@ $$
 
 ***Systematic Component***
 
+
 $$
 \begin{alignat*}{4}
 && \eta_i &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p}&&\text{where $p$ is the number of predictors}\\
@@ -21,3 +22,7 @@ $$
 &&        &                                                                        &&\text{which represent a different thing}\\
 \end{alignat*}
 $$ 
+
+***The link Function***
+
+Usually in GKM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  However, in the context of Binomial Distribution, we are usually more interested in estimation the probability of success $p$ more than the number of trial to get sucess.
