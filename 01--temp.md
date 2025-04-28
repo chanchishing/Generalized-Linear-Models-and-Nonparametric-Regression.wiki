@@ -55,6 +55,6 @@ $$
 &&           &= exp\left\\{y\ \theta + n\ ln(\frac{1+e^\theta}{1+e^\theta}-\frac{e^\theta}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
 &&           &= exp\left\\{y\ \theta + n\ ln(\frac{1}{1+e^\theta}) + ln{n \choose y} \right\\} && \\
 &&           &= exp\left\\{y\ \theta - n\ ln(1+e^\theta) + ln{n \choose y} \right\\} && \\
-&&           &= exp\left\\{y\ \theta + b(\theta) + ln{n \choose y} \right\\} && \text{Let $b(\theta)=-n \ ln(1+e^theta)$}\\\\
+&&           &= exp\left\\{y\ \theta - b(\theta) + ln{n \choose y} \right\\} && \text{Let $b(\theta)=n \ ln(1+e^theta)$}\\\\
 \end{alignat*}
 $$ 
