@@ -43,5 +43,7 @@ $$
 $$
 \begin{alignat*}{4}
 &&P(Y=y;n,p) &= {n \choose y}p^y(1-p)^{n-y} && \text{PMF of Binominal Distribution}\\
+&&           &= exp\left\\{ln\left\\{{n \choose y}p^y(1-p)^{n-y} \right\\}\right\\} && \text{Take log and then apply $exp()$ on PMF,}\\
+&&           &                                                                      && \text{$exp(ln(x))=x$, nothing changed}\\
 \end{alignat*}
 $$ 
