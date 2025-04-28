@@ -49,6 +49,8 @@ $$
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(p) - y\ ln(1-p) + n\ ln(1-p) \right\\} && \\
 &&           &= exp\left\\{ln{n \choose y} + y\ ln(\frac {p} {1-p}) + n\ ln(1-p) \right\\} && \\
 &&           &= exp\left\\{y\ ln(\frac {p} {1-p}) + n\ ln(1-p) + ln{n \choose y} \right\\} && \\
-&&           &= exp\left\\{y\ \theta + n\ ln(1-p) + ln{n \choose y} \right\\} && \text{let $\theta=ln(\frac {p} {1-p})$}\\
+&&           &= exp\left\\{y\ \theta + n\ ln(1-p) + ln{n \choose y} \right\\} && \text{Let $\theta=ln(\frac {p} {1-p})$}\\
+&&           &=                                                               && \text{$\because \theta=ln(\frac {p} {1-p}) \Rightarrow e^\theta = \frac{p}{1-p}$}\\
+&&           &                                                                && \text{$\ \Rightarrow p=\frac{e^\theta}{1+e^\theta}$}\\
 \end{alignat*}
 $$ 
