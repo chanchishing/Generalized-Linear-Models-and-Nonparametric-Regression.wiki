@@ -25,4 +25,4 @@ $$
 
 ***The Link Function***
 
-Usually in GLM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  In the context of Binomial Distribution, $E(Y)$ means the expected no. of trails to get a success which is equal to $np$, (i.e. $E(Y)=np$). However, we are usually more interested in estimating the probability of success, $p$, than the number of trial, $n$, to get success.  Since $p$ can be easily deduced from $\mu$ and $n$ ($p=\frac{E(Y)} {n} = \frac{\mu} {n}$), we will use the link function to link $\eta$ to $p$ instead of $\mu$.
+Usually in GLM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  In the context of Binomial Distribution, $E(Y)$ means the expected no. success which is equal to $np$, (i.e. $E(Y)=np$). However, we are usually more interested in estimating the probability of success, $p$, than the number of success $n$.  Since $p$ can be easily deduced from $\mu$ and $n$ ($p=\frac{E(Y)} {n} = \frac{\mu} {n}$), we will use the link function to link $\eta$ to $p$ instead of $\mu$.
