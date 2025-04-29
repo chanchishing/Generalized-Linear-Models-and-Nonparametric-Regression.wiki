@@ -35,7 +35,7 @@ $$
 \end{alignat*}
 $$
 
-The Logit function is the canonical link for the binomial family in the GLM framework. The Logic function is defined as 
+The Logit function is the canonical link function for the binomial family in the GLM framework. The Logic function is defined as 
 
 $$
 \begin{alignat*}{4}
@@ -44,3 +44,5 @@ $$
 &&        &\stackrel {set} = \eta_i && \\
 \end{alignat*}
 $$
+
+Note: the Logit function is equivalent to the [$\theta$ parameter of Binomial Distribution in the Exponential Form](). 
