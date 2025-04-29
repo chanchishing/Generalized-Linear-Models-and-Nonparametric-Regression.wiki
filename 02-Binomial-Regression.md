@@ -35,7 +35,7 @@ $$
 \end{alignat*}
 $$
 
-The Logit function is the canonical link function for the binomial family in the GLM framework. The Logic function is defined as 
+- The **Logit** function is the canonical link function for the binomial family in the GLM framework. The Logic function is defined as 
 
 $$
 \begin{alignat*}{4}
@@ -45,13 +45,26 @@ $$
 \end{alignat*}
 $$
 
-Note: 
-1. The Logit function is equivalent to the $\theta$ parameter of [Binomial Distribution in its Exponential Form](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/01--Generalied-Linear-Model#example-binomial-distribution-is-an-exponential-family-distribution). 
+&ensp;&ensp;Note: 
+   1. The Logit function is equivalent to the $\theta$ parameter of [Binomial Distribution in its Exponential Form](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/01--Generalied-Linear-Model#example-binomial-distribution-is-an-exponential-family-distribution). 
 
-2. By rearranging terms of the Logit function, we can express $p$ (i.e. inverse of g()) in terms of $\theta$ as below. Also note $p$ is between $0$ and $1$ as when $\theta$ approaches to zero, $p$ becomes zero; And when $\theta$ approaches to $\infty$, $p$ becomes $1$.
+   2. By rearranging terms of the Logit function, we can express $p$ (i.e. inverse of g()) in terms of $\theta$ as below. Also note $p$ is between $0$ and $1$ as when $\theta$ approaches to zero, $p$ becomes zero; And when $\theta$ approaches to $\infty$, $p$ becomes $1$.
 
 $$
 \begin{alignat*}{4}
 && p_i &= \frac {e^\theta} {1+e^\theta} && \\
 \end{alignat*}
 $$
+
+- Another function that can be used as the link function for Binomial Regression is the **Probit** function, which is the inverse of the CDF of Normal Distribution. 
+
+$$
+\begin{alignat*}{4}
+&& g(p_i) &= \Phi^{-1}(p_i) && \\
+&&        &\stackrel {set} = \eta_i && \\
+\end{alignat*}
+$$
+
+&ensp;&ensp;Note: 
+   1. If we use the inverse of the Normal CDF as the link function, the inverse of $g(p_i)$ is the CDF of Normal, therefore the possible value of $p_i$ is also between 0 and 1. 
+
