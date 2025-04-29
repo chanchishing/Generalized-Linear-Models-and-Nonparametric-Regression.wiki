@@ -70,3 +70,17 @@ $$
 
 ### Binomial Regression Parameter Estimation ###
 We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Binomial Regression.
+
+$$
+\begin{alignat*}{4}
+&&P(Y=y_i) &= {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} && \text{PMF of Binomial Distribution}\\
+\end{alignat*}
+$$ 
+
+The joint PMF is the product of the PMF.
+
+$$
+\begin{alignat*}{4}
+&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} && \text{PMF of Binomial Distribution}\\
+\end{alignat*}
+$$ 
