@@ -48,7 +48,7 @@ $$
 Note: 
 1. The Logit function is equivalent to the $\theta$ parameter of [Binomial Distribution in its Exponential Form](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/01--Generalied-Linear-Model#example-binomial-distribution-is-an-exponential-family-distribution). 
 
-2. By rearranging terms of the Logit function, we can express $p$ (i.e. inverse of g()) in terms of $\theta$ as below. $p$ is between $0$ and $1$ as when $\theta$ approaches to zero, $p$ becomes zero; And when $\theta$ approaches to $\infty$, $p$ becomes $1$.
+2. By rearranging terms of the Logit function, we can express $p$ (i.e. inverse of g()) in terms of $\theta$ as below. Also note $p$ is between $0$ and $1$ as when $\theta$ approaches to zero, $p$ becomes zero; And when $\theta$ approaches to $\infty$, $p$ becomes $1$.
 
 $$
 \begin{alignat*}{4}
