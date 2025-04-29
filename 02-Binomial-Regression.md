@@ -77,10 +77,10 @@ $$
 \end{alignat*}
 $$ 
 
-The joint PMF is the product of the PMF.
+The joint PMF of independent Binomial Distribution is the product of all individual Binomial PMF.
 
 $$
 \begin{alignat*}{4}
-&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} && \text{PMF of Binomial Distribution}\\
+&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n (\left{n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} )\right && \text{Joint PMF of Binomial Distribution}\\
 \end{alignat*}
 $$ 
