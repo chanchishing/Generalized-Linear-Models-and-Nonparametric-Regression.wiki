@@ -53,6 +53,7 @@ $$
 $$
 \begin{alignat*}{4}
 && p_i &= \frac {e^\theta} {1+e^\theta} && \\
+&&     &= \frac {e^\eta} {1+e^\eta} && \\
 \end{alignat*}
 $$
 
