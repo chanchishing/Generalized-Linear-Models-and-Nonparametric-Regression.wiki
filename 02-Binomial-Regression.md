@@ -45,4 +45,4 @@ $$
 \end{alignat*}
 $$
 
-Note: the Logit function is equivalent to the [$\theta$ parameter of Binomial Distribution in the Exponential Form](). 
+Note: the Logit function is equivalent to the $\theta$ parameter of [Binomial Distribution in its Exponential Form](). 
