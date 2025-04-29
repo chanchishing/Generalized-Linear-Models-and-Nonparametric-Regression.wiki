@@ -69,4 +69,4 @@ $$
    1. If we use the inverse of the Normal CDF as the link function, the inverse of $g(p_i)$ is the CDF of Normal, therefore the possible value of $p_i$ is also between 0 and 1. 
 
 ### Binomial Regression Parameter Estimation ###
-We can use [Maximun Likelihood Method (MLE)]() to estimate the parameter of Binomial Regression.
+We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Binomial Regression.
