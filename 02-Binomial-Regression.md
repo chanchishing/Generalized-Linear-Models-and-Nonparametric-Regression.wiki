@@ -26,3 +26,11 @@ $$
 ***The Link Function***
 
 Usually in GLM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  In the context of Binomial Distribution, $E(Y)$ means the expected no. success which is equal to $np$, (i.e. $E(Y)=np$). However, we are usually more interested in estimating the probability of getting success, $p$, than the number of trials $n$.  Since $p$ can be easily deduced from $\mu$ and $n$, ($p=\frac{E(Y)} {n} = \frac{\mu} {n}$), we will use the link function to link $\eta$ to $p$ instead of $\mu$.
+
+$$
+\begin{alignat*}{4}
+&& g(p_i) &=\eta_i && \\
+&&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \text{where $p$ is the number of predictors}\\
+&&        &                                                                         && \text{and $p_i$ is the probability of success} \\ 
+\end{alignat*}
+$$ 
