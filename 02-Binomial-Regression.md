@@ -33,4 +33,14 @@ $$
 &&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \text{where $p$ is the number of predictors}\\
 &&        &                                                                         && \text{and $p_i$ is the probability of success} \\ 
 \end{alignat*}
-$$ 
+$$
+
+The Logit function is the canonical link for the binomial family in the GLM framework. The Logic function is defined as 
+
+$$
+\begin{alignat*}{4}
+&& g(p_i) &= ln (\frac {p_i} {1-p_i}) && \\
+&&        &= \theta && \\
+&&        &\stackrel {set} = \eta_i && \\
+\end{alignat*}
+$$
