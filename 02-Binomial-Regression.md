@@ -92,9 +92,9 @@ Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x
 $$
 \begin{alignat*}{4}
 &&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \\
-&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] \right) && \text{taking log on $L$ to get the log-likelihood function $l$}\\
+&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] \right) && \text{Taking log on $L$ to get the log-likelihood function $l$}\\
 && & &&\\
-&& &=\cdots &&\\
+&& &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
 && &=\sum\\limits_{i=1}^n \left[ y_i\ n_i - n_i\ ln(1+e^{n_i}) + ln{n_i \choose y_i} \right] && \\
 \end{alignat*}
