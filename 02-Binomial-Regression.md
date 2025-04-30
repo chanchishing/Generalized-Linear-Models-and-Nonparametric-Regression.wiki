@@ -74,7 +74,7 @@ We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Sta
 
 $$
 \begin{alignat*}{4}
-&&P(Y=y_i) &= {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} && \text{PMF of Binomial Distribution}\\
+&&P(Y=y_i) &= {n_i \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} && \text{PMF of Binomial Distribution}\\
 \end{alignat*}
 $$ 
 
@@ -82,8 +82,8 @@ The joint PMF of independent Binomial Distribution is the product of all individ
 
 $$
 \begin{alignat*}{4}
-&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} \right] && \text{Joint PMF of Binomial Distribution}\\
-&& &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \text{Using Logit as the link function we have $p_i = \frac {e^{\eta_i}} {1+e^{\eta_i}}$}\\
+&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} \right] && \text{Joint PMF of Binomial Distribution}\\
+&& &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \text{Using Logit as the link function we have $p_i = \frac {e^{\eta_i}} {1+e^{\eta_i}}$}\\
 \end{alignat*}
 $$ 
 
@@ -91,8 +91,12 @@ Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x
 
 $$
 \begin{alignat*}{4}
-&&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \\
-&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] \right) && \text{taking log on $L$ to get the log-likelihood function $l$}\\
+&&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \\
+&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] \right) && \text{taking log on $L$ to get the log-likelihood function $l$}\\
+&& & &&\\
+&& &=\cdots &&\\
+&& & &&\\
+&& &=\sum\\limits_{i=1}^n \left[ y_i\ n_i - n_i\ ln(1+e^{n_i}) + ln{n_i \choose y_i} \right] && \\
 \end{alignat*}
 $$ 
 
