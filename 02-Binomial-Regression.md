@@ -86,3 +86,12 @@ $$
 && &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \text{Using Logit as the link function we have $p_i = \frac {e^{\eta_i}} {1+e^{\eta_i}}$}\\
 \end{alignat*}
 $$ 
+
+Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p}$, the joint PMF (which is also the Likelihood function $L$) is a function of $\overrightarrow{\beta}$
+
+$$
+\begin{alignat*}{4}
+&&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \\
+\end{alignat*}
+$$ 
+
