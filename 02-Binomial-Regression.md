@@ -41,7 +41,7 @@ $$
 \begin{alignat*}{4}
 && g(p_i) &= ln (\frac {p_i} {1-p_i}) && \\
 &&        &= \theta &&  \text{Logit is equivalent to the $\theta$ parameter of Binomial Distribution in its Exponential Form}\\
-&&        &\stackrel {set} = \eta_i && \text{as we set Logit function as link function to link $p_i$ to $\eta$, $\theta$=$\eta$}\\
+&&        &\stackrel {set} = \eta_i && \text{as we set Logit function as link function to link $p_i$ to $\eta$, $\theta$=$\eta_i$}\\
 \end{alignat*}
 $$
 
@@ -53,7 +53,7 @@ $$
 $$
 \begin{alignat*}{4}
 && p_i &= \frac {e^\theta} {1+e^\theta} && \text{Inverse of $g(p_i)$}\\
-&&     &= \frac {e^\eta} {1+e^\eta}     && \text{$\theta$ is $\eta$ as we set Logit as the link function}\\
+&&     &= \frac {e^{\eta_i}} {1+e^{\eta_i}}     && \text{$\theta$ is $\eta_i$ as we set Logit as the link function}\\
 \end{alignat*}
 $$
 
