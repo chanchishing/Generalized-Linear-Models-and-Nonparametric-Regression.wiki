@@ -83,6 +83,6 @@ The joint PMF of independent Binomial Distribution is the product of all individ
 $$
 \begin{alignat*}{4}
 &&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n-y_i} \right] && \text{Joint PMF of Binomial Distribution}\\
-&& &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^\eta} {1+e^\eta}\right)}^{y_i}\ \left(1-\frac {e^\eta} {1+e^\eta} \right)^{n-y_i} \right] && \text{}\\
+&& &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^\eta} {1+e^\eta}\right)}^{y_i}\ \left(1-\frac {e^\eta} {1+e^\eta} \right)^{n-y_i} \right] && \text{Using Logit as the link function we have $p_i = \frac {e^\eta} {1+e^\eta}$}\\
 \end{alignat*}
 $$ 
