@@ -92,6 +92,7 @@ Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x
 $$
 \begin{alignat*}{4}
 &&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] && \\
+&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n-y_i} \right] \right) && \text{taking log on $L$ to get the log-likelihood function $l$}\\
 \end{alignat*}
 $$ 
 
