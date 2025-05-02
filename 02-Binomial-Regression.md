@@ -104,12 +104,18 @@ The log-likelihood function of Binomial Regression cannot be optimised (maximise
 
 ### Interpretation of Binomial Regression Parameters ###
 
-The Binomial Regression is formulated as : 
+We formulated the Binomial Regression as : 
 
 $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
-&&        &= \ln(\frac{p} {1-p}) && \text{note the ratio $\frac{p} {1-p}$ is actually the definition of odd ratio,}\\ 
-&&        &= \ln(\frac{p} {1-p}) && \text{so $ln(\frac{p} {1-p})$ can be regard as the log-odd}\\ 
+&&        &= \ln(\frac{p} {1-p}) && \text{note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio,}\\ 
+&&        &= \ln(\frac{p} {1-p}) && \text{so $ln(\frac{p} {1-p})$ can be regarded as the log-odds}\\ 
 \end{alignat*}
 $$
+
+Therefore the regression parameters (the $\beta$ s) can be interpreted as follow:
+
+1. $\beta_0$ is the log-odds of success when all the predictors are zero.
+
+2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by $e^{\beta_j}$
