@@ -119,3 +119,4 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 1. $\beta_0$ is the log-odds of success when all the predictors are zero.
 
 2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by $e^{\beta_j}$
+
