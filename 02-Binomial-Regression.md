@@ -114,7 +114,7 @@ $$
 \end{alignat*}
 $$
 
-Therefore the regression parameters (the $\beta$ s) can be interpreted as follow (when Logit function is used as the link function):
+Therefore the regression parameters (the $\beta$ s) can be interpreted as follow (provided that Logit function is used as the link function):
 
 1. $\beta_0$ is the log-odds of success when all the predictors are zero.
 
