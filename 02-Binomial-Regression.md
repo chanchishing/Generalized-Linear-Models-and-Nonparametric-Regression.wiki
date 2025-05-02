@@ -104,7 +104,7 @@ The log-likelihood function of Binomial Regression cannot be optimised (maximise
 
 ### Interpretation of Binomial Regression Parameters ###
 
-We formulated the Binomial Regression as : 
+We formulated the Binomial Regression using the Logit function as below : 
 
 $$
 \begin{alignat*}{4}
@@ -114,7 +114,7 @@ $$
 \end{alignat*}
 $$
 
-Therefore the regression parameters (the $\beta$ s) can be interpreted as follow:
+Therefore the regression parameters (the $\beta$ s) can be interpreted as follow (when Logit function is used as the link function):
 
 1. $\beta_0$ is the log-odds of success when all the predictors are zero.
 
