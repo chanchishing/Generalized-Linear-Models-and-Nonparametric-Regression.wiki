@@ -96,7 +96,20 @@ $$
 && & &&\\
 && &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
-&& &=\sum\\limits_{i=1}^n \left[ y_i\ n_i - n_i\ ln(1+e^{n_i}) + ln{n_i \choose y_i} \right] && \\
+&& &=\sum\\limits_{i=1}^n \left[ y_i\ \eta_i - n_i\ ln(1+e^{\eta_i}) + ln{n_i \choose y_i} \right] && \\
 \end{alignat*}
 $$ 
 
+The log-likelihood function of Binomial Regression cannot be optimised (maximised) by using analytic (Calculus) method but it can be solved (approximated) by other numerical methods.
+
+### Interpretation of Binomial Regression Parameters ###
+
+The Binomial Regression is formulated as : 
+
+$$
+\begin{alignat*}{4}
+&& \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
+&&        &= \ln(\frac{p} {1-p}) && \text{note the ratio $\frac{p} {1-p}$ is actually the definition of odd ratio,}\\ 
+&&        &= \ln(\frac{p} {1-p}) && \text{so $ln(\frac{p} {1-p})$ can be regard as the log-odd}\\ 
+\end{alignat*}
+$$
