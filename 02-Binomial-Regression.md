@@ -42,8 +42,8 @@ $$
 && g(p_i) &= ln (\frac {p_i} {1-p_i}) && \\
 &&        &= \theta &&  \text{Logit is equivalent to the $\theta$ parameter of Binomial Distribution in its Exponential Form}\\
 &&        &\stackrel {set} = \eta_i && \text{as we set Logit function as link function to link $p_i$ to $\eta$, $\theta$=$\eta_i$}\\
-&& \frac {p} {1-p} &= e^{\eta_i} && \text{Note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio,} \\
-&&        &                      && \text{so $ln(\frac{p} {1-p})$ is regarded as the log-odds}\\
+&& \frac {p} {1-p} &= e^{\eta_i} && \text{Note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio, and it is $e^{\eta_i}$} \\
+&&        &                      && \text{and $ln(\frac{p} {1-p})$ is regarded as the log-odds}\\
 \end{alignat*}
 $$
 
@@ -111,8 +111,7 @@ We formulated the Binomial Regression using the Logit function as below :
 $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
-&&        &= \ln(\frac{p} {1-p}) && \text{note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio,}\\ 
-&&        &                      && \text{so $ln(\frac{p} {1-p})$ can be regarded as the log-odds}\\ 
+&&        &= \ln(\frac{p} {1-p}) && \\ 
 \end{alignat*}
 $$
 
@@ -125,10 +124,15 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 
 $$
 \begin{alignat*}{4}
-&& &\text{odds of 1 unit increase in $x_j$ for $\eta$ is } &&\\
+&& &\text{for a 1 unit increase in $x_j$, the odds, $\eta$, becomes: } &&\\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p}} \cdot e^{\beta_j}   && \\ 
-&&=&e^\eta \cdot\ e^\{\beta_j}  && \\ 
+&&=&e^\eta \cdot\ e^\{\beta_j}  && \\
+&& & && \\ 
+&& & && \\ 
+&& &\text{So the log-odds becomes: } &&\\
+&& =&ln(e^\eta \cdot\ e^\{\beta_j}) &&\\
+&& =&\eta + \beta_j && \\
 \end{alignat*}
 $$
