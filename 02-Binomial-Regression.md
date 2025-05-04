@@ -122,10 +122,10 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 
 $$
 \begin{alignat*}{4}
-&& &e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
-&&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
-&&=&\left(e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{2} + ~~~~~ \cdots + \beta_p x_{p}}\right) \cdot e^{\beta_j}  && \\ 
-&&=&ln(\frac {p}{1-p}) \cdot e^{\beta_j}  && \\ 
-&&=&\eta \cdot e^{\beta_j}  && \\ 
+&& &\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p} && \\
+&&=&\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}  && \\ 
+&&=&\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p} +\beta_j   && \\ 
+&&=&\eta + \beta_j  && \\ 
+&&=&ln(\frac {p} {1-p}) + \beta_j  && \\ 
 \end{alignat*}
 $$
