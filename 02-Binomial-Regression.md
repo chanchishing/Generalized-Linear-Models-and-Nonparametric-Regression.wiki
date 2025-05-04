@@ -110,7 +110,7 @@ $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
 &&        &= \ln(\frac{p} {1-p}) && \text{note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio,}\\ 
-&&        &= \ln(\frac{p} {1-p}) && \text{so $ln(\frac{p} {1-p})$ can be regarded as the log-odds}\\ 
+&&        &                      && \text{so $ln(\frac{p} {1-p})$ can be regarded as the log-odds}\\ 
 \end{alignat*}
 $$
 
@@ -120,3 +120,12 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 
 2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by $e^{\beta_j}$
 
+$$
+\begin{alignat*}{4}
+&& &e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
+&&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
+&&=&(e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{2} + ~~~~~~~~ \cdots + \beta_p x_{p}}) \cdot e^{\beta_j}  && \\ 
+&&=&ln(\frac {p}{1-p}) \cdot e^{\beta_j}  && \\ 
+&&=&\eta \cdot e^{\beta_j}  && \\ 
+\end{alignat*}
+$$
