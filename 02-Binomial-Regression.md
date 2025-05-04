@@ -42,6 +42,8 @@ $$
 && g(p_i) &= ln (\frac {p_i} {1-p_i}) && \\
 &&        &= \theta &&  \text{Logit is equivalent to the $\theta$ parameter of Binomial Distribution in its Exponential Form}\\
 &&        &\stackrel {set} = \eta_i && \text{as we set Logit function as link function to link $p_i$ to $\eta$, $\theta$=$\eta_i$}\\
+&& \frac {p} {1-p} &= e^{\eta_i} && \text{Note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio,} \\
+&&        &                      && \text{so $ln(\frac{p} {1-p})$ is regarded as the log-odds}\\
 \end{alignat*}
 $$
 
@@ -120,12 +122,13 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 
 2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by $e^{\beta_j}$
 
+
 $$
 \begin{alignat*}{4}
-&& &\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p} && \\
-&&=&\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}  && \\ 
-&&=&\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p} +\beta_j   && \\ 
-&&=&\eta + \beta_j  && \\ 
-&&=&ln(\frac {p} {1-p}) + \beta_j  && \\ 
+&& &\text{odds of 1 unit increase in $x_j$ for $\eta$ is } &&\\
+&&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
+&&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
+&&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p}} \cdot e^{\beta_j}   && \\ 
+&&=&e^\eta \cdot\ e^\{\beta_j}  && \\ 
 \end{alignat*}
 $$
