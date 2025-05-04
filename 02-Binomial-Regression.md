@@ -124,7 +124,7 @@ $$
 \begin{alignat*}{4}
 && &e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
-&&=&(e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{2} + ~~~~~~~~ \cdots + \beta_p x_{p}}) \cdot e^{\beta_j}  && \\ 
+&&=&\left(e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{2} + ~~~~~ \cdots + \beta_p x_{p}}\right) \cdot e^{\beta_j}  && \\ 
 &&=&ln(\frac {p}{1-p}) \cdot e^{\beta_j}  && \\ 
 &&=&\eta \cdot e^{\beta_j}  && \\ 
 \end{alignat*}
