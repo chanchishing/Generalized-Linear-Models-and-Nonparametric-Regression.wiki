@@ -102,7 +102,7 @@ $$
 \end{alignat*}
 $$ 
 
-The log-likelihood function of Binomial Regression cannot be optimised (maximised) for $\hat{\vec{\beta}}$ by using analytic (Calculus) method but it can be solved (approximated) by other numerical methods.
+The log-likelihood function of Binomial Regression cannot be optimised (maximised) for $\widehat{\vec{\beta}}$ by using analytic (Calculus) method but it can be solved (approximated) by other numerical methods.
 
 ### Interpretation of Binomial Regression Parameters ###
 
@@ -146,7 +146,7 @@ The deviance is defined as:
 
 $$
 \begin{alignat*}{4}
-&& D&= -2 \left[ l(\hat{\vec{\beta}}) -  l(saturated\ model)\right]&&\\
+&& D&= -2 \left[ l(\widehat{\vec{\beta}}) -  l(saturated\ model)\right]&&\\
 \end{alignat*}
 $$
 
