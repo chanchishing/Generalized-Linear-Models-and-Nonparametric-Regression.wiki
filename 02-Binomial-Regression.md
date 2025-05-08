@@ -136,3 +136,23 @@ $$
 && =&\eta + \beta_j && \\
 \end{alignat*}
 $$
+
+
+### GLM Deviance ###
+
+GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.
+
+The deviance is defined as:
+
+$$
+\begin{alignat*}{4}
+&& D&= -2 \left[ l(\hat{\vec{\beta}}) -  l(saturated\ model)\right]&&\\
+\end{alignat*}
+$$
+
+| Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
+|--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
+| **Total variation**| Total variation in $y_i$ vs. mean        | $\text{TSS} = \sum (y_i - \bar{y})^2$ | Fit of intercept-only model            | $D_{\text{null}} = -2 \left[ \log L(\text{null}) - \log L(\text{saturated}) \right]$ |
+| **Model error**    | Unexplained variance                     | $\text{RSS} = \sum (y_i - \hat{y}_i)^2$ | Lack of fit of full model              | $D_{\text{resid}} = -2 \left[ \log L(\text{fitted}) - \log L(\text{saturated}) \right]$ |
+| **Model gain**     | Improvement due to predictors            | $\text{ESS} = \text{TSS} - \text{RSS}$ | Deviance reduction                     | $D_{\text{null}} - D_{\text{resid}}$                                           |
+| **Proportion fit** | Proportion of variance explained         | $R^2 = 1 - \frac{\text{RSS}}{\text{TSS}}$ | Proportion of deviance explained       | $R^2_{\text{pseudo}} = 1 - \frac{D_{\text{resid}}}{D_{\text{null}}}$          |
