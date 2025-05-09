@@ -140,9 +140,9 @@ $$
 
 ### GLM Deviance ###
 
-GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.  The idea is if to calculate the log-likelihood difference of our fitted model and the log-likelihood of every sample data point (knows as the saturated model), if we have a small difference then we have a good fit.  
+GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.  The idea is to calculate the log-likelihood difference of our fitted model and the log-likelihood of every sample data point (knows as the saturated model), if we have a small difference then we have a good fit.  
 
-The $-2$ factor at the front of the Deviance formula is for hypothesis testing on goodness of fit, as it can be shown that $D$ follows the $\chi$-squared distribution.
+The factor of $-2$ is included so that, under large-sample conditions, the deviance approximately follows a chi-squared distribution, enabling hypothesis testing on model fit.
 
 The deviance is defined as:
 
