@@ -152,6 +152,8 @@ $$
 \end{alignat*}
 $$
 
+The factor of $-2$ is included so that, under large-sample conditions, the deviance approximately follows a chi-squared distribution, enabling hypothesis testing on model fit.
+
 | Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
 |--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
 | **Total variation**| Total variation in $y_i$ vs. mean        | $\text{TSS} = \sum (y_i - \bar{y})^2$ | Fit of intercept-only model            | $D_{\text{null}} = -2 \left[ ln\ L(\text{null}) - ln\ L(\text{saturated}) \right]$ |
