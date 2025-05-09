@@ -98,8 +98,9 @@ $$
 && & &&\\
 && &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
-&& &=\sum\\limits_{i=1}^n \left[ y_i\ \eta_i - n_i\ ln(1+e^{\eta_i}) + ln{n_i \choose y_i} \right] && \text{note the log-likelhood function is a function} \\
-&& &                                                                                               && \text{of $\beta$'s as $\eta_i$ is a function of $\beta$'s } \\
+&& & &&\\
+&& &=\sum\\limits_{i=1}^n \left[ y_i\ \eta_i - n_i\ ln(1+e^{\eta_i}) + ln{n_i \choose y_i} \right] && \text{Note the log-likelhood function $ln\ L$ is a} \\
+&& &                                                                                               && \text{function of $\beta$'s as $\eta_i$ is a function of $\beta$'s } \\
 \end{alignat*}
 $$ 
 
