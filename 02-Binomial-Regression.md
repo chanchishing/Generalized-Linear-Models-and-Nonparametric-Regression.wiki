@@ -162,7 +162,7 @@ D_{null} = - 2 \left[ln\ L(null) - ln\ L(saturated) \right]
 \end{alignat*}
 $$
 
-Comparing the null deviance to the deviance of a fitted model helps assess the explanatory power added by the predictors.
+Comparing the null deviance to the deviance of a fitted model helps assess the explanatory power added by the predictors.  And this comparison is analogous to the Sum of Squares of the Standard Linear Regression, the similarity is summarized as the table below.
 
 | Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
 |--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
