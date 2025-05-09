@@ -176,6 +176,10 @@ Comparing the null deviance to the deviance of a fitted model helps assess the e
 
 In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
 
+- For the log-likelihood of the fitted model, we plug in the fitted $\beta$'s, $\hat{\vec{\beta}}$ into the log-likelhood
+
+- For the log-likelihood of the null model, there is no predictor variable, therefore $\eta=\beta_0$ 
+
 $$
 \begin{alignat*}{4}
 \text{For $ln\ L(fitted)$, } &\text{set $\beta=\hat{\vec{\beta}}$} &&\text{;The solution of the fit} \\
