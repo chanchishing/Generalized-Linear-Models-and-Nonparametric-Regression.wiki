@@ -126,7 +126,7 @@ Therefore the regression parameters (the $\beta$ s) can be interpreted as follow
 
 $$
 \begin{alignat*}{4}
-&& &\text{for a 1 unit increase in $x_j$, the odds, $\eta$, becomes: } &&\\
+&& &\text{For a 1 unit increase in $x_j$, the odds, $\eta$, becomes: } &&\\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p}} \cdot e^{\beta_j}   && \\ 
@@ -176,3 +176,9 @@ Comparing the null deviance to the deviance of a fitted model helps assess the e
 
 In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
 
+$$
+\begin{alignat*}{4}
+\text{For $ln\ L(fitted)$, } &\text{set $\beta=\hat{\vec{\beta}}$} &&\text{;The solution of the fit} \\
+\text{For $ln\ L(null)$, } &\text{set $\beta=\hat{\vec{\beta}}$} &&\text{;} \\
+\end{alignat*}
+$$
