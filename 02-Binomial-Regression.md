@@ -176,9 +176,9 @@ Comparing the null deviance to the deviance of a fitted model helps assess the e
 
 In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
 
-- For the log-likelihood of the fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$, into the log-likelilhood
+- For the log-likelihood of the Fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$, into the log-likelilhood
 
-- For the log-likelihood of the null model, there is no predictor variable, therefore $\beta_0=\eta_i$ for all $i$'s. 
+- For the log-likelihood of the Null model, there is no predictor variable, therefore $\beta_0=\eta_i$ for all $i$'s. 
 
 $$
 \begin{alignat*}{4}
@@ -190,3 +190,5 @@ $$
 &&        &=ln(\frac{\overline{y}}{1-\overline{y}})     && \text{where $\overline{y}=\frac{\sum y_i}{\sum n_i}$}\\
 \end{alignat*}
 $$
+
+- For the log-likelihood of the Saturated model, it is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled.  Because Deviances are defined as a relative measure, we’re measuring differences relative to the Saturated model, and setting the log-likelihood of a Saturated model of zero, it’s similar to setting a reference point at zero.
