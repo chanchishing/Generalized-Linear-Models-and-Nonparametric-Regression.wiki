@@ -94,7 +94,7 @@ Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x
 $$
 \begin{alignat*}{4}
 &&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n_i-y_i} \right] && \\
-&&l(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n_i-y_i} \right] \right) && \text{Taking log on $L$ to get the log-likelihood function $l$}\\
+&&ln\ L(\overrightarrow{\beta}) &= ln \left(\prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n_i-y_i} \right] \right) && \text{Taking log on $L$ to get the log-likelihood function $ln\ L$}\\
 && & &&\\
 && &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
@@ -146,13 +146,13 @@ The deviance is defined as:
 
 $$
 \begin{alignat*}{4}
-&& D&= -2 \left[ l(\widehat{\vec{\beta}}) -  l(saturated\ model)\right]&&\\
+&& D&= -2 \left[ ln\ L(\widehat{\vec{\beta}}) -  ln\ L(saturated\ model)\right]&&\\
 \end{alignat*}
 $$
 
 | Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
 |--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
-| **Total variation**| Total variation in $y_i$ vs. mean        | $\text{TSS} = \sum (y_i - \bar{y})^2$ | Fit of intercept-only model            | $D_{\text{null}} = -2 \left[ \log L(\text{null}) - \log L(\text{saturated}) \right]$ |
-| **Model error**    | Unexplained variance                     | $\text{RSS} = \sum (y_i - \hat{y}_i)^2$ | Lack of fit of full model              | $D_{\text{resid}} = -2 \left[ \log L(\text{fitted}) - \log L(\text{saturated}) \right]$ |
+| **Total variation**| Total variation in $y_i$ vs. mean        | $\text{TSS} = \sum (y_i - \bar{y})^2$ | Fit of intercept-only model            | $D_{\text{null}} = -2 \left[ ln\ L(\text{null}) - ln\ L(\text{saturated}) \right]$ |
+| **Model error**    | Unexplained variance                     | $\text{RSS} = \sum (y_i - \hat{y}_i)^2$ | Lack of fit of full model              | $D_{\text{resid}} = -2 \left[ ln\ L(\text{fitted}) - ln\ L(\text{saturated}) \right]$ |
 | **Model gain**     | Improvement due to predictors            | $\text{ESS} = \text{TSS} - \text{RSS}$ | Deviance reduction                     | $D_{\text{null}} - D_{\text{resid}}$                                           |
 | **Proportion fit** | Proportion of variance explained         | $R^2 = 1 - \frac{\text{RSS}}{\text{TSS}}$ | Proportion of deviance explained       | $R^2_{\text{pseudo}} = 1 - \frac{D_{\text{resid}}}{D_{\text{null}}}$          |
