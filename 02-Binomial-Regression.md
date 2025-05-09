@@ -176,13 +176,17 @@ Comparing the null deviance to the deviance of a fitted model helps assess the e
 
 In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
 
-- For the log-likelihood of the fitted model, we plug in the fitted $\beta$'s, $\hat{\vec{\beta}}$ into the log-likelhood
+- For the log-likelihood of the fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$, into the log-likelilhood
 
-- For the log-likelihood of the null model, there is no predictor variable, therefore $\eta=\beta_0$ 
+- For the log-likelihood of the null model, there is no predictor variable, therefore $\beta_0=\eta_i$ for all $i$'s. 
 
 $$
 \begin{alignat*}{4}
-\text{For $ln\ L(fitted)$, } &\text{set $\beta=\hat{\vec{\beta}}$} &&\text{;The solution of the fit} \\
-\text{For $ln\ L(null)$, } &\text{set $\beta=\hat{\vec{\beta}}$} &&\text{;} \\
+&& \beta_0&=\eta_i &&\text{$\eta_i$ is the same for all $i$'s} \\ 
+&&        &=ln(\frac{p_i}{1-p_i}) &&\text{$\eta_i$ is the log-odds,} \\
+&&        &                       &&\text{$\therefore$ log-odds is the same for all $i$'s} \\
+&&        &                       &&\text{$\therefore$ $p_i$ is the same for all $i$'s} \\
+&&        &=ln(\frac{p}{1-p})     &&\text{write $p_i$ as $p$ as they are the same} \\
+&&        &=ln(\frac{\overline{y}}{1-\overline{y}})     && \text{where $\overline{y}=\frac{\sum y_i}{\sum n_i}$}\\
 \end{alignat*}
 $$
