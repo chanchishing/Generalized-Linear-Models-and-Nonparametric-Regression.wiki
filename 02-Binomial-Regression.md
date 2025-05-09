@@ -140,7 +140,7 @@ $$
 
 ### GLM Deviance ###
 
-GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.  Specifically, deviance compares the log-likelihood of the fitted model to that of a saturated model, which perfectly fits the data by using one parameter per observation. A smaller deviance implies a better fit., if we have a small difference then we have a good fit.  
+GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.  Specifically, **GLM Residue Deviance** compares the log-likelihood of the fitted model to that of a saturated model, which perfectly fits the data by using one parameter per observation. A smaller deviance implies a better fit., if we have a small difference then we have a good fit.  
 
 The factor of $-2$ is included so that, under large-sample conditions, the deviance approximately follows a chi-squared distribution, enabling hypothesis testing on model fit.
 
@@ -148,11 +148,21 @@ The deviance is defined as:
 
 $$
 \begin{alignat*}{4}
-&& D&= -2 \left[ ln\ L(fitted) -  ln\ L(saturated)\right]&&\\
+&& D_{resid}&= -2 \left[ ln\ L(fitted) -  ln\ L(saturated)\right]&&\\
 \end{alignat*}
 $$
 
 The factor of $-2$ is included so that, under large-sample conditions, the deviance approximately follows a chi-squared distribution, enabling hypothesis testing on model fit.
+
+The **GLM null model** is a baseline model that includes only the intercept term and no predictors. It assumes that the response variable has the same expected value for all observations, typically estimating this value using the overall mean (for Gaussian models) or overall proportion (for binomial models). The null model is used to compute the **null deviance**, which quantifies how well this simple model fits the data:
+
+$$
+\begin{alignat*}{4}
+D_{null} = - 2 \left[ln\ L(null) - ln\ L(saturated) \right]
+\end{alignat*}
+$$
+
+Comparing the null deviance to the deviance of a fitted model helps assess the explanatory power added by the predictors.
 
 | Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
 |--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
