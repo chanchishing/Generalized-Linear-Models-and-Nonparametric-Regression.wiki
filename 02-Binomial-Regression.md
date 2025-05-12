@@ -196,11 +196,11 @@ $$
 
 ### GLM Goodness of Fit Test ###
 
-To tests whether the fitted model fits well enough overall, this is a goodness-of-fit test for the a single fitted model.
+This is a goodness-of-fit test for the a single GLM fitted model, it tests whether the GLM fitted model fits well enough overall.
 
-We have a model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
+We have a GLM model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
 
-It can be shown that the Residue Deviance is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large (n>5) and the assuption of GLM is met:
+It can be shown that the Residue Deviance of a GLM is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large ($n>5$) and  other GLM assumptions are met:
 
 $$
 \begin{alignat*}{4}
@@ -208,7 +208,6 @@ $$
 \end{alignat*}
 $$ 
 
-&& D_{resid} & \sim \chi^{2}_{n-(p+1)} && \\
 ​
  
 You reject 
