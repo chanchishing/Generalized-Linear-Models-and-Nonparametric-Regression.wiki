@@ -192,3 +192,54 @@ $$
 $$
 
 - For the log-likelihood of the Saturated model, it is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled.  Because Deviances are defined as a relative measure, we’re measuring differences relative to the Saturated model, and setting the log-likelihood of a Saturated model of zero, it’s similar to setting a reference point at zero.
+
+
+### GLM Goodness of Fit Test ###
+
+To tests whether the fitted model fits well enough overall, this is a goodness-of-fit test for the a single fitted model.
+
+We have a model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
+
+The residual deviance is  
+𝐷
+resid
+D 
+resid
+​
+ .
+
+Under the null hypothesis that the model is appropriate, we expect:
+
+𝐷
+resid
+∼
+𝜒
+𝑛
+−
+(
+𝑝
++
+1
+)
+2
+D 
+resid
+​
+ ∼χ 
+n−(p+1)
+2
+​
+ 
+You reject 
+𝐻
+0
+H 
+0
+​
+  if 
+𝐷
+resid
+D 
+resid
+​
+  is too large, meaning the model does not fit well.
