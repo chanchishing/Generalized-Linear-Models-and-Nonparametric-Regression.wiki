@@ -208,4 +208,4 @@ $$
 \end{alignat*}
 $$ 
 
-The null hypothesis is the model fit well (i.e. the Residue Deviance is small), if the Residue Deviance is too large (above critical value), the we have statistical evidence that the model does not fit well.
+The null hypothesis is the model fit well (i.e. the Residue Deviance is small), if the Residue Deviance is too large (above critical value), then we have statistical evidence that the model does not fit well.
