@@ -202,6 +202,13 @@ We have a model with $p$ predictors, then the total number of parameters is $(p+
 
 It can be shown that the Residue Deviance is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large (n>5) and the assuption of GLM is met:
 
+$$
+\begin{alignat*}{4}
+&& D_{resid} & \sim \chi_{n-(p+1)}^{2} && \\
+\end{alignat*}
+$$ 
+
+&& D_{resid} & \sim \chi^{2}_{n-(p+1)} && \\
 ​
  
 You reject 
