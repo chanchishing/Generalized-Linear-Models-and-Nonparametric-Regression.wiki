@@ -200,34 +200,8 @@ To tests whether the fitted model fits well enough overall, this is a goodness-o
 
 We have a model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
 
-The residual deviance is  
-𝐷
-resid
-D 
-resid
-​
- .
+It can be shown that the Residue Deviance is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large (n>5) and the assuption of GLM is met:
 
-Under the null hypothesis that the model is appropriate, we expect:
-
-𝐷
-resid
-∼
-𝜒
-𝑛
-−
-(
-𝑝
-+
-1
-)
-2
-D 
-resid
-​
- ∼χ 
-n−(p+1)
-2
 ​
  
 You reject 
