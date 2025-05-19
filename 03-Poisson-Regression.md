@@ -33,6 +33,17 @@ $$
 \end{alignat*}
 $$
 
+#### Exposure and the Rate Parameter of Poisson Regression #### 
+
+The rate parameter, $lambda$, of Poisson Distrbution is a count of events divided by some measure of that unit's **exposure** (a particular unit of observation e.g. time period/unit area).  In Poisson Regression, exposure can be handled as an offset parameter.  Think of $\lambda_i$ as $\frac{y_i}{e_i}$ where $y_i$ is the no. of occurrence per unit of exposure $e_i$ for the $i$-th observation.  Then we can express the link function in the following way:
+
+$$
+\begin{alignat*}{4}
+&& g(\lambda) &=ln(\frac{y_i}{e_i}) && \\
+&& ln(\frac{y_i}{e_i}) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
+\end{alignat*}
+$$
+
 ### Poisson Regression Parameter Estimation ###
 We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Poisson Regression.
 
