@@ -23,8 +23,7 @@ $$
 
 ***The Link Function***
 
-Usually in GLM, the link function, $g$, describes how the mean response, $\mu=E(Y)$ is linked to $\eta$.  In the context of Binomial Distribution, $E(Y)$ means the expected no. success which is equal to $np$, (i.e. $E(Y)=np$). However, we are usually more interested in estimating the probability of getting success, $p$, than the number of trials $n$.  Since $p$ can be easily deduced from $\mu$ and $n$, ($p=\frac{E(Y)} {n} = \frac{\mu} {n}$), we will use the link function to link $\eta$ to $p$ instead of $\mu$.
-
+In the context of Poisson Distribution, $E(Y)$ means the expected no. occurance is equal to $\lambda$, (i.e. $E(Y)=\lambda$). 
 $$
 \begin{alignat*}{4}
 && g(p_i) &=\eta_i && \\
