@@ -42,7 +42,7 @@ $$
 && g(\lambda) &=ln(\frac{y_i}{e_i}) && \\
 && ln(\frac{y_i}{e_i}) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 && ln(y_i)-ln(e_i) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
-&& ln(y_i) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} +-ln(e_i) && \\
+&& ln(y_i) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} + ln(e_i) && \\
 \end{alignat*}
 $$
 
