@@ -39,10 +39,8 @@ The rate parameter, $lambda$, of Poisson Distrbution is a count of events divide
 
 $$
 \begin{alignat*}{4}
-&& g(\lambda) &=ln(\frac{y_i}{e_i}) && \\
-&& ln(\frac{y_i}{e_i}) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
-&& ln(y_i)-ln(e_i) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
-&& ln(y_i) &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} + ln(e_i) && \\
+&& g(\lambda_i) &=ln(\frac{y_i}{e_i}) && \\
+&&              &= ln(y_i) - ln(e_i) && \\
 \end{alignat*}
 $$
 
@@ -51,7 +49,7 @@ We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Sta
 
 $$
 \begin{alignat*}{4}
-&&P(Y=y_i) &= {n_i \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n_i-y_i} && \text{PMF of Binomial Distribution}\\
+&&P(Y=y_i) &= \dfrac {e^{-\lambda_i}\lambda_i^{y_i}} {y_i !},\ \ y_i=0,1,2,\cdots&&  \text{PMF of Poisson Distribution}\\
 \end{alignat*}
 $$ 
 
