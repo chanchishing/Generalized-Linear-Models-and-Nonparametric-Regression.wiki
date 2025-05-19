@@ -33,42 +33,6 @@ $$
 \end{alignat*}
 $$
 
-- The **Logit** function is the canonical link function for the binomial family in the GLM framework. The Logic function is defined as 
-
-$$
-\begin{alignat*}{4}
-&& g(p_i) &= ln (\frac {p_i} {1-p_i}) && \\
-&&        &= \theta &&  \text{Logit is equivalent to the $\theta$ parameter of Binomial Distribution in its Exponential Form}\\
-&&        &\stackrel {set} = \eta_i && \text{as we set Logit function as link function to link $p_i$ to $\eta$, $\theta$=$\eta_i$}\\
-&& \frac {p} {1-p} &= e^{\eta_i} && \text{Note the ratio $\frac{p} {1-p}$ is also the definition of odds ratio, and it is $e^{\eta_i}$} \\
-&&        &                      && \text{and $ln(\frac{p} {1-p})$ is regarded as the log-odds}\\
-\end{alignat*}
-$$
-
-&ensp;&ensp;Note: 
-   1. The Logit function is equivalent to the $\theta$ parameter of [Binomial Distribution in its Exponential Form](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/01--Generalied-Linear-Model#example-binomial-distribution-is-an-exponential-family-distribution). 
-
-   2. By rearranging terms of the Logit function, we can express $p$ (i.e. inverse of $g(p_i)$ ) in terms of $\theta$ as below. Also note $p_i$ is between $0$ and $1$ as when $\theta$ approaches to zero, $p_i$ becomes zero; And when $\theta$ approaches to $\infty$, $p$ becomes $1$.
-
-$$
-\begin{alignat*}{4}
-&& p_i &= \frac {e^\theta} {1+e^\theta} && \text{Inverse of $g(p_i)$}\\
-&&     &= \frac {e^{\eta_i}} {1+e^{\eta_i}}     && \text{$\theta$ is $\eta_i$ as we set Logit as the link function}\\
-\end{alignat*}
-$$
-
-- Another function that can be used as the link function for Binomial Regression is the **Probit** function, which is the inverse of the CDF of Normal Distribution. 
-
-$$
-\begin{alignat*}{4}
-&& g(p_i) &= \Phi^{-1}(p_i) && \\
-&&        &\stackrel {set} = \eta_i && \\
-\end{alignat*}
-$$
-
-&ensp;&ensp;Note: 
-   1. If we use the inverse of the Normal CDF as the link function, the inverse of $g(p_i)$ is the CDF of Normal, therefore the possible value of $p_i$ is also between 0 and 1. 
-
 ### Binomial Regression Parameter Estimation ###
 We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Binomial Regression.
 
