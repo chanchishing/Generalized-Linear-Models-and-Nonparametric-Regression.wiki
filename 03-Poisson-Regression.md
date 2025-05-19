@@ -23,12 +23,13 @@ $$
 
 ***The Link Function***
 
-In the context of Poisson Distribution, $E(Y)$ means the expected no. occurance is equal to $\lambda$, (i.e. $E(Y)=\lambda$). 
+In the context of Poisson Distribution, $E(Y)$ means the expected no. occurrence and it is equal to $\lambda$, (i.e. $E(Y)=\lambda$). And the Canonical Link function for Poisson Regression is the log function $ln(\lambda)$.
+
 $$
 \begin{alignat*}{4}
-&& g(p_i) &=\eta_i && \\
-&&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \text{where $p$ is the number of predictors}\\
-&&        &                                                                         && \text{and $p_i$ is the probability of success} \\ 
+&& g(\lambda) &=\eta_i && \\
+&&        &= ln(\lambda) && \\
+&&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 \end{alignat*}
 $$
 
