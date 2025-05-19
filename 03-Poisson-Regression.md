@@ -1,6 +1,6 @@
 ### Poisson Regression ###
 
-The Binomial Regression is a case of GLM and its GLM components are as follow
+The Poisson Regression is a case of GLM and its GLM components are as follow
 
 ***The Random Component***
 
