@@ -53,12 +53,12 @@ $$
 \end{alignat*}
 $$ 
 
-The joint PMF of independent Binomial Distribution is the product of all individual Binomial PMF.
+The joint PMF of independent Poisson Distribution is the product of all individual Poisson PMF.
 
 $$
 \begin{alignat*}{4}
-&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ p_i^{y_i}\ (1-p_i)^{n_i-y_i} \right] && \text{Joint PMF of Binomial Distribution}\\
-&& &= \prod\limits_{i=1}^n \left[ {n_i \choose y_i}\ {\left(\frac {e^{\eta_i}} {1+e^{\eta_i}}\right)}^{y_i}\ \left(1-\frac {e^{\eta_i}} {1+e^{\eta_i}} \right)^{n_i-y_i} \right] && \text{Using Logit as the link function we have $p_i = \frac {e^{\eta_i}} {1+e^{\eta_i}}$}\\
+&&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\lambda_i}\lambda_i^{y_i}} {y_i !} \right] && \text{Joint PMF of Poisson Distribution}\\
+&& &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\lambda_i}\lambda_i^{y_i}} {y_i !} \right] && \text{Using $ln(\lambda)$ as the link function}\\
 \end{alignat*}
 $$ 
 
