@@ -33,8 +33,8 @@ $$
 \end{alignat*}
 $$
 
-### Binomial Regression Parameter Estimation ###
-We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Binomial Regression.
+### Poisson Regression Parameter Estimation ###
+We can use [Maximun Likelihood Method (MLE)](https://github.com/chanchishing/Statistics-Class/wiki/Using-Method-of-Maximum-Likelihood-to-estimate-Distribution-Parameters#idea-of-method-of-maximum-likelihood-mle) to estimate the parameter of Poisson Regression.
 
 $$
 \begin{alignat*}{4}
