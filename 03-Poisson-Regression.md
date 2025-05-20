@@ -31,7 +31,7 @@ $$
 &&        &= ln(\lambda_i) && \\
 &&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 &&        & &&\\
-&& &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}=exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
+&& &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}=\exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
 \end{alignat*}
 $$
 
@@ -68,9 +68,9 @@ Recall $\eta_i= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x
 $$
 \begin{alignat*}{4}
 &&L(\overrightarrow{\beta}) &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\lambda_i}\ \eta_i^{y_i}} {y_i !} \right] && \\
-&& &= \prod\limits_{i=1}^n \left[ \dfrac {exp\\{-e^{\eta_i}\\}\ exp\\{ y_i \eta_i  \\}} {y_i !} \right] && \text{Using $ln(\lambda)$ as the link function $\Rightarrow \lambda_i=e^\eta_i$  }\\
-&& &= \prod\limits_{i=1}^n \left[ \dfrac {exp\\{y_i \eta_i -e^{\eta_i}\\}} {y_i !} \right] && \\
-&&ln\ L(\overrightarrow{\beta}) &= ln \left( \prod\limits_{i=1}^n \left[ \dfrac {exp\\{y_i \eta_i -e^{\eta_i}\\}} {y_i !} \right] \right) && \text{Taking log on $L$ to get the log-likelihood function $ln\ L$}\\
+&& &= \prod\limits_{i=1}^n \left[ \dfrac {\exp\\{-e^{\eta_i}\\}\ \exp\\{ y_i \eta_i  \\}} {y_i !} \right] && \text{Using $ln(\lambda)$ as the link function $\Rightarrow \lambda_i=e^\eta_i$  }\\
+&& &= \prod\limits_{i=1}^n \left[ \dfrac {\exp\\{y_i \eta_i -e^{\eta_i}\\}} {y_i !} \right] && \\
+&&ln\ L(\overrightarrow{\beta}) &= ln \left( \prod\limits_{i=1}^n \left[ \dfrac {\exp\\{y_i \eta_i -e^{\eta_i}\\}} {y_i !} \right] \right) && \text{Taking log on $L$ to get the log-likelihood function $ln\ L$}\\
 && & &&\\
 && &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
@@ -90,7 +90,7 @@ $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
 &&        &= \ln(\lambda) && \\ 
-&& \lambda &= exp(\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p}) && \\ 
+&& \lambda &= \exp(\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p}) && \\ 
 \end{alignat*}
 $$
 
