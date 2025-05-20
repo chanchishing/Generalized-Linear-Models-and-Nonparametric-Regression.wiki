@@ -200,7 +200,7 @@ This is a goodness-of-fit test for the a single GLM fitted model, it tests wheth
 
 We have a GLM model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
 
-It can be shown that the Residue Deviance of a GLM is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large ($n>5$) and  other GLM assumptions are met:
+It can be shown that the Residue Deviance of a GLM is a $\chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large ($n>5$) and  other GLM assumptions are met:
 
 $$
 \begin{alignat*}{4}
