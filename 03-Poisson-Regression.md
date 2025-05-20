@@ -96,23 +96,18 @@ $$
 
 Therefore the regression parameters (the $\beta$ s) can be interpreted as follow:
 
-1. $e^{\beta_0}$ is the mean of the response when all the predictors are set to zeros.
+1. For the intercept, $\beta_0$: $e^{\beta_0}$ is the mean of the response when all the predictors are set to zeros.
 
-2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by a factor of $e^{\beta_j}$
+2. For other parameters, $\beta_j$'s: $e^{\beta_j}$, is the multiplicative increase in the means of the response for a one unit increase in $x_j$ holding all other predictors constant.
 
 
 $$
 \begin{alignat*}{4}
-&& &\text{For a 1 unit increase in $x_j$, the odds, $\eta$, becomes: } &&\\
+&& &\text{For a 1 unit increase in $x_j$, $\eta$, becomes: } &&\\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j(x_{j}+1) + \cdots + \beta_p x_{p}} && \\
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + \beta_j + \cdots + \beta_p x_{p}}  && \\ 
 &&=&e^{\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots +\beta_j x_{j} + ~~~~~~~~ \cdots + \beta_p x_{p}} \cdot e^{\beta_j}   && \\ 
-&&=&e^\eta \cdot\ e^\{\beta_j}  && \text{note $e^\eta$ is the odds} \\
-&& & && \\ 
-&& & && \\ 
-&& &\text{So the log-odds becomes: } &&\\
-&& =&ln(e^\eta \cdot\ e^\{\beta_j}) &&\\
-&& =&\eta + \beta_j && \text{note $\eta$ is the log-odds} \\
+&&=&e^\eta \cdot\ e^\{\beta_j}  && \text{note $e^\eta$ is $\lambda$} \\
 \end{alignat*}
 $$
 
