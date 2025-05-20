@@ -84,16 +84,16 @@ The log-likelihood function of Poisson Regression cannot be optimised (maximised
 
 ### Interpretation of Poisson Regression Parameters ###
 
-We formulated the Binomial Regression using the Logit function as below : 
+We formulated the Poission Regression using the $ln(\lambda)$ as the link function: 
 
 $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
-&&        &= \ln(\frac{p} {1-p}) && \\ 
+&&        &= \ln(\lambda) && \\ 
 \end{alignat*}
 $$
 
-Therefore the regression parameters (the $\beta$ s) can be interpreted as follow (provided that Logit function is used as the link function):
+Therefore the regression parameters (the $\beta$ s) can be interpreted as follow:
 
 1. $\beta_0$ is the log-odds of success when all the predictors are zero.
 
