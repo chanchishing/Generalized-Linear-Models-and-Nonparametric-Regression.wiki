@@ -80,9 +80,9 @@ $$
 \end{alignat*}
 $$ 
 
-The log-likelihood function of Binomial Regression cannot be optimised (maximised) for $\hat{\vec{\beta}}$ by using analytic (Calculus) method but it can be solved (approximated) by other numerical methods.
+The log-likelihood function of Poisson Regression cannot be optimised (maximised) for $\hat{\vec{\beta}}$ by using analytic (Calculus) method but it can be solved (approximated) by other numerical methods.
 
-### Interpretation of Binomial Regression Parameters ###
+### Interpretation of Poisson Regression Parameters ###
 
 We formulated the Binomial Regression using the Logit function as below : 
 
