@@ -90,12 +90,13 @@ $$
 \begin{alignat*}{4}
 && \eta   &= \beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p} && \\
 &&        &= \ln(\lambda) && \\ 
+&& \lambda &= exp(\beta_0 + \beta_1 x_1 + \beta_2 x_{2} + \cdots + \beta_p x_{p}) && \\ 
 \end{alignat*}
 $$
 
 Therefore the regression parameters (the $\beta$ s) can be interpreted as follow:
 
-1. $\beta_0$ is the log-odds of success when all the predictors are zero.
+1. $e^{\beta_0}$ is the mean of the response when all the predictors are set to zeros.
 
 2. A unit increase in $x_j$ with all other predictors held constant, increases the log-odds of success by $\beta_j$; Or, a unit increase in $x_j$ with all other predictors held constant increases the odds of success by a factor of $e^{\beta_j}$
 
