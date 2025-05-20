@@ -27,8 +27,8 @@ In the context of Poisson Distribution, $E(Y)$ means the expected no. occurrence
 
 $$
 \begin{alignat*}{4}
-&& g(\lambda) &=\eta_i && \\
-&&        &= ln(\lambda) && \\
+&& g(\lambda_i) &=\eta_i && \\
+&&        &= ln(\lambda_i) && \\
 &&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 &&        & &&\\
 && &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}=exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
@@ -60,7 +60,7 @@ The joint PMF of independent Poisson Distribution is the product of all individu
 $$
 \begin{alignat*}{4}
 &&P(\overrightarrow{y}) &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\lambda_i}\lambda_i^{y_i}} {y_i !} \right] && \text{Joint PMF of Poisson Distribution}\\
-&& &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\lambda_i}\lambda_i^{y_i}} {y_i !} \right] && \text{Using $ln(\lambda)$ as the link function $\Rightarrow \lambda_i=\eta_i$  }\\
+&& &= \prod\limits_{i=1}^n \left[ \dfrac {e^{-\eta_i}\ \eta_i^{y_i}} {y_i !} \right] && \text{Using $ln(\lambda)$ as the link function $\Rightarrow \lambda_i=\eta_i$  }\\
 \end{alignat*}
 $$ 
 
