@@ -198,7 +198,7 @@ $$
 &&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} -  \left \\{-2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
 &&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} +  \left \\{2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
 && & && \\
-&& &= \cdots\ \cdots &&\text{simplification not shown}\\
+&& &= \cdots \text{log simplification not shown} \cdots && \\
 && & && \\
 && &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i})    \right]&& \\
 \end{alignat*}
