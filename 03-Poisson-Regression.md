@@ -190,6 +190,13 @@ We can make use of the fact the the Residual Deviance is a $\chi^2$-distribution
 
 $$
 \begin{alignat*}{4}
+&& D_{resid} & \sim \chi_{n-(p+1)}^{2} && \\
+\end{alignat*}
+$$ 
+
+
+$$
+\begin{alignat*}{4}
 && H_0 &: \text{The model with $p$ parameters fits well enough} && \text{vs}\\
 && H_1 &: \text{The model with $p$ parameters does not fit well enough} && \\
 \end{alignat*}
