@@ -173,7 +173,7 @@ $$
 \end{alignat*}
 $$
 
-- In can be shown that the Residual Deviance of individual data point $i$ of the fitted model is $d_i$ is:
+- In can be shown that the Residual Deviance of an individual data point $i$, $d_i$, of the fitted model is as below and $d_i$'s follow the $Normal(0,1)$ distribution :
 
 $$
 \begin{alignat*}{4}
