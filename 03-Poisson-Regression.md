@@ -190,7 +190,7 @@ $$
 \end{alignat*}
 $$
 
-- The Residual Deviance measure.... it is the difference of Deviance of the Fitted Model and the Deviance of the Saturated Model and if follows the $\chi^2$ distribution with degrees of freedom $(n-(p+1))$ 
+- The Residual Deviance measure.... it is the difference of Deviance of the Fitted Model and the Deviance of the Saturated Model.  It can be shown that the  Residual Deviance of a GLM is a $\chi^2$ distribution with degrees of freedom $n-(p+1)$ 
 
 $$
 \begin{alignat*}{4}
@@ -200,7 +200,9 @@ $$
 && & && \\
 && &= \cdots \text{log simplification not shown} \cdots && \\
 && & && \\
-&& &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i})    \right]&& \\
+&& &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i})    \right]&&  \\
+&& & && \\
+&& &\sim \chi^2\left(n-(p+1)\right)
 \end{alignat*}
 $$
 
