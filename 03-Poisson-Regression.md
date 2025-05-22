@@ -190,6 +190,23 @@ $$
 \end{alignat*}
 $$
 
+- The Residual Deviance measure.... it is the difference of Deviance of the Fitted Model and the Deviance of the Saturated Model and if follows the $\chi^2$ distribution with degrees of freedom $(n-(p+1))$ 
+
+$$
+\begin{alignat*}{4}
+&& D_{reaid} &= D_{p} - D_{sat} && \\
+&&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} -  \left \\{-2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
+&&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} +  \left \\{2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
+&& & && \\
+&& &= \cdots\ \cdots &&\text{simplification not shown}\\
+&& & && \\
+&& &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i})    \right]&& \\
+\end{alignat*}
+$$
+
+
+
+
 ### GLM Goodness of Fit Test ###
 
 This is a goodness-of-fit test for the a single GLM fitted model, it tests whether the GLM fitted model fits well enough overall.
