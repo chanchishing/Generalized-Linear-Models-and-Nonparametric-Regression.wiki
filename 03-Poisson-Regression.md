@@ -182,7 +182,7 @@ $$
 \end{alignat*}
 $$
 
-- The Deviance  of the Saturated model is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled. As in the saturated model each individual data point is used as the estimator, $\hat{\eta_i}= y_i$ for each $i$. 
+- The Deviance  of the Saturated model is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is  theoretically maximum possible for the data sampled. Since in the saturated model, each individual data is its own estimator, we have $\hat{\eta_i}= y_i$ for each $i$. 
 
 $$
 \begin{alignat*}{4}
