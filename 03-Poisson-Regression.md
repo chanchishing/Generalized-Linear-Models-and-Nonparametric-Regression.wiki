@@ -170,6 +170,12 @@ $$
 \end{alignat*}
 $$
 
+$$
+\begin{alignat*}{4}
+&& D_{null}&= -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\overline{y}) - \overline{y} - ln(y_i !) \right] &&\text{plug-in $\hat{\eta}=ln(\overline{y})$ for Null model} \\
+\end{alignat*}
+$$
+
 - For the log-likelihood of the Saturated model, it is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled.  Because Deviances are defined as a relative measure, we’re measuring differences relative to the Saturated model, and setting the log-likelihood of a Saturated model of zero, it’s similar to setting a reference point at zero.
 
 
