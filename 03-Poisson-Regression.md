@@ -113,39 +113,6 @@ $$
 \end{alignat*}
 $$
 
-
-### GLM Deviance ###
-
-GLM Deviance measures the goodness of fit of a GLM model — it's a generalization of the residual sum of squares used in linear regression, but adapted for the likelihood-based framework of GLMs.  Specifically, **GLM Residue Deviance** compares the log-likelihood of the fitted model to that of a saturated model, which perfectly fits the data by using one parameter per observation. A smaller deviance implies a better fit., if we have a small difference then we have a good fit.  
-
-The factor of $-2$ is included so that, under large-sample conditions, the deviance approximately follows a chi-squared distribution, enabling hypothesis testing on model fit.
-
-The deviance is defined as:
-
-$$
-\begin{alignat*}{4}
-&& D_{resid}&= -2 \left[ ln\ L(fitted) -  ln\ L(saturated)\right]&&\\
-\end{alignat*}
-$$
-
-The **GLM null model** is a baseline model that includes only the intercept term and no predictors. It assumes that the response variable has the same expected value for all observations, typically estimating this value using the overall mean (for Gaussian models) or overall proportion (for binomial models). The null model is used to compute the **null deviance**, which quantifies how well this simple model fits the data:
-
-$$
-\begin{alignat*}{4}
-D_{null} = - 2 \left[ln\ L(null) - ln\ L(saturated) \right]
-\end{alignat*}
-$$
-
-Comparing the null deviance to the deviance of a fitted model helps assess the explanatory power added by the predictors.  And this comparison is analogous to the Sum of Squares of the Standard Linear Regression, the similarity is summarized as the table below.
-
-| Concept            | Linear Regression (Meaning)             | Formula                              | GLM (Meaning)                         | Formula                                                                      |
-|--------------------|------------------------------------------|---------------------------------------|----------------------------------------|-------------------------------------------------------------------------------|
-| **Total variation**| Total variation in $y_i$ vs. mean        | $\text{TSS} = \sum (y_i - \bar{y})^2$ | Fit of intercept-only model            | $D_{\text{null}} = -2 \left[ ln\ L(\text{null}) - ln\ L(\text{saturated}) \right]$ |
-| **Model error**    | Unexplained variance                     | $\text{RSS} = \sum (y_i - \hat{y}_i)^2$ | Lack of fit of full model              | $D_{\text{resid}} = -2 \left[ ln\ L(\text{fitted}) - ln\ L(\text{saturated}) \right]$ |
-| **Model gain**     | Improvement due to predictors            | $\text{ESS} = \text{TSS} - \text{RSS}$ | Deviance reduction                     | $D_{\text{null}} - D_{\text{resid}}$                                           |
-| **Proportion fit** | Proportion of variance explained         | $R^2 = 1 - \frac{\text{RSS}}{\text{TSS}}$ | Proportion of deviance explained       | $R^2_{\text{pseudo}} = 1 - \frac{D_{\text{resid}}}{D_{\text{null}}}$          |
-
-
 ### Deviance of Poisson Regression ###
 
 The Deviance of GLM models is expressed in terms of the loglikelihood function
@@ -194,7 +161,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& D_{reaid} &= D_{p} - D_{sat} && \\
+&& D_{resid} &= D_{p} - D_{sat} && \\
 &&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} -  \left \\{-2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
 &&           &= \left \\{ -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] \right \\} +  \left \\{2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] \right \\}&& \\
 && & && \\
