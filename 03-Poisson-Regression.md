@@ -202,7 +202,7 @@ $$
 \end{alignat*}
 $$
 
-If we get a large $chi^2$-statistics (p-value smaller than $\alpha$), we reject the null hypothesis.
+If there is a large deviance difference between the fitted model and the best (yet, overfitted) saturated model, it means there is plenty   room to improvement in the fit (e.g. adding additional predictors that can explain the variability). So if the $chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter is fit the data well.  
 
 
 
