@@ -173,6 +173,14 @@ $$
 \end{alignat*}
 $$
 
+- In can be shown that the Residual Deviance of individual data point $i$ of the fitted model is $d_i$ is:
+
+$$
+\begin{alignat*}{4}
+&& d_i &= sign(y_i-\hat{\lambda_i})\ \sqrt{2\ ( ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i}))} && \\
+\end{alignat*}
+$$
+
 
 
 
