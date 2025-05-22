@@ -120,17 +120,17 @@ The Deviance of GLM models is expressed in terms of the loglikelihood function
 $$
 \begin{alignat*}{4}
 && D&= -2ln(\hat{\beta}) && \\ 
-&&  &= -2\sum\\limits_{i=1}^n \left[ y_i\ \hat{\eta_i} - e^{\hat{\eta_i}} - ln(y_i !) \right] &&\text{for Poisson Regression, plug in the loglikelhood of Posisson Regression} \\
+&&  &= -2\sum\\limits_{i=1}^n \left[ y_i\ \hat{\eta}_i - e^{\hat{\eta}_i} - ln(y_i !) \right] &&\text{for Poisson Regression, plug in the loglikelhood of Posisson Regression} \\
 \end{alignat*}
 $$
 
 We plug-in different values of $\beta$'s into the Deviance formula on of Poisson Regression to calculate the respective deviances.
 
-- For the Deviance Fitted model, we plug in the fitted result of $\hat{\eta_i}$, which is equal to $ln(\hat{\lambda_i})$ into the Deviance formula
+- For the Deviance Fitted model, we plug in the fitted result of $\hat{\eta}_i$, which is equal to $ln(\hat{\lambda}_i)$ into the Deviance formula
 
 $$
 \begin{alignat*}{4}
-&& D_{p}&= -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda_i}) - \hat{\lambda_i} - ln(y_i !) \right] && \\
+&& D_{p}&= -2\sum\\limits_{i=1}^n \left[ y_i\ ln(\hat{\lambda}_i) - \hat{\lambda}_i - ln(y_i !) \right] && \\
 \end{alignat*}
 $$
 
