@@ -195,7 +195,7 @@ $$
 \end{alignat*}
 $$
 
-If we get a large $chi^s$-statistics (p-value smaller than $\alpha$), we reject the null hypothesis.
+If we get a large $chi^2$-statistics (p-value smaller than $\alpha$), we reject the null hypothesis.
 
 
 
