@@ -31,7 +31,9 @@ $$
 && ln(\lambda_i)&= \eta_i && \text{plug in the canonical link function}\\
 &&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 &&        & &&\\
-&& &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}=\exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
+&& &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}$} &&\\
+&& &\text{$\Rightarrow \lambda = e^{\eta_i}$} &&\\
+&& &\text{$\ \ \ \ \ \ \ \ =\exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
 \end{alignat*}
 $$
 
