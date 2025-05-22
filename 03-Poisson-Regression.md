@@ -75,7 +75,7 @@ $$
 && &=\cdots \ \cdots &&\text{Simplifications not shown}\\
 && & &&\\
 && & &&\\
-&& &=\sum\\limits_{i=1}^n \left[ y_i\ \eta_i - e^{n_i} - ln(y_i !) \right] && \text{Note the log-likelhood function $ln\ L$ is a} \\
+&& &=\sum\\limits_{i=1}^n \left[ y_i\ \eta_i - e^{\eta_i} - ln(y_i !) \right] && \text{Note the log-likelhood function $ln\ L$ is a} \\
 && &                                                                                               && \text{function of $\beta$'s as $\eta_i$ is a function of $\beta$'s } \\
 \end{alignat*}
 $$ 
@@ -144,7 +144,16 @@ Comparing the null deviance to the deviance of a fitted model helps assess the e
 | **Proportion fit** | Proportion of variance explained         | $R^2 = 1 - \frac{\text{RSS}}{\text{TSS}}$ | Proportion of deviance explained       | $R^2_{\text{pseudo}} = 1 - \frac{D_{\text{resid}}}{D_{\text{null}}}$          |
 
 
-### Deviance of Binomial Regression ###
+### Deviance of Poisson Regression ###
+
+The Deviance of GLM models is expressed in terms of the loglikelihood function
+
+$$
+\begin{alignat*}{4}
+&& D&= -2ln(\hat{\beta}) && \\ 
+&&  &= -2\sum\\limits_{i=1}^n \left[ y_i\ \hat{\eta_i} - e^{\hat{\eta_i}} - ln(y_i !) \right] &&\text{for Poisson Regression, plug in the loglikelhood of Posisson Regression} \\
+\end{alignat*}
+$$
 
 In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
 
