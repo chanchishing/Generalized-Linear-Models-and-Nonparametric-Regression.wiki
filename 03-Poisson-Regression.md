@@ -157,7 +157,7 @@ $$
 \end{alignat*}
 $$
 
-- The Residual Deviance measure.... it is the difference of Deviance of the Fitted Model and the Deviance of the Saturated Model.  It can be shown that the  Residual Deviance of a GLM is a $\chi^2$ distribution with degrees of freedom $n-(p+1)$ 
+- The Residual Deviance measure is the difference of Deviance of the Fitted Model and the Deviance of the Saturated Model.  It can be shown that the  Residual Deviance of a GLM is a $\chi^2$ distribution with degrees of freedom $n-(p+1)$ 
 
 $$
 \begin{alignat*}{4}
@@ -186,7 +186,18 @@ $$
 
 ### GLM Goodness of Fit Test ###
 
-This is a goodness-of-fit test for the a single GLM fitted model, it tests whether the GLM fitted model fits well enough overall.
+We can make use of the fact the the Residual Deviance is a $\chi^2$-distribution to test test the goodness-of-fit test of a GLM model.
+
+$$
+\begin{alignat*}{4}
+&& H_0 &: \text{The model with $p$ parameters fits well enough} && \text{vs}\\
+&& H_1 &: \text{The model with $p$ parameters does not fit well enough} && \\
+\end{alignat*}
+$$
+
+If we get a large $chi^s$-statistics (p-value smaller than $\alpha$), we reject the null hypothesis.
+
+
 
 We have a GLM model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
 
