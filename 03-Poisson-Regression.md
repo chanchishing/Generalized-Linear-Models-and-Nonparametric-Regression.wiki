@@ -202,18 +202,4 @@ $$
 \end{alignat*}
 $$
 
-If there is a large deviance difference between the fitted model and the best (yet, overfitted) saturated model, it means there is plenty   room to improvement in the fit (e.g. adding additional predictors that can explain the variability). So if the $chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter is fit the data well.  
-
-
-
-We have a GLM model with $p$ predictors, then the total number of parameters is $(p+1)$ (including the intercept).
-
-It can be shown that the Residue Deviance of a GLM is a $chi^2$-distribution with degrees of freedom $n-(p+1)$, if n is large ($n>5$) and  other GLM assumptions are met:
-
-$$
-\begin{alignat*}{4}
-&& D_{resid} & \sim \chi_{n-(p+1)}^{2} && \\
-\end{alignat*}
-$$ 
-
-The null hypothesis is the model fit well (i.e. the Residue Deviance is small), if the Residue Deviance is too large (above critical value), then we have statistical evidence that the model does not fit well.
+If there is a large deviance difference between the fitted model and the 'prefect' (yet, overfitted) saturated model, it means there is plenty   of room to improvement in the fit (e.g. adding additional predictors that explain the variability better). So if the $chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
