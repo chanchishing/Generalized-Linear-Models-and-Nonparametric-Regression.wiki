@@ -27,8 +27,8 @@ In the context of Poisson Distribution, $E(Y)$ means the expected no. occurrence
 
 $$
 \begin{alignat*}{4}
-&& g(\lambda_i) &=\eta_i && \\
-&&        &= ln(\lambda_i) && \\
+&& g(\lambda_i) &= \eta_i && \\
+&& ln(\lambda_i)&= \eta_i && \text{plug in the canonical link function}\\
 &&        &= \beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p} && \\
 &&        & &&\\
 && &\text{The above implies $\Rightarrow \lambda = e^{\eta_i}=\exp(\beta_0 + \beta_1 x_{i,1} + \beta_2 x_{i,2} + \cdots + \beta_p x_{i,p})$} &&\\
@@ -163,8 +163,8 @@ We plug-in different values of $\beta$'s into the Deviance formula on of Poisson
 
 $$
 \begin{alignat*}{4}
-&& \beta_0&=\eta_i && \\ 
-&&        &=ln(\overline{y}) && \\
+&& ln(\lambda) &= \eta && \text{the Poisson link function}\\ 
+&& ln(\overline{y}) &= \hat{\eta} && \text{$\hat{\lambda}=\overline{y}$ under Null model}\\
 \end{alignat*}
 $$
 
