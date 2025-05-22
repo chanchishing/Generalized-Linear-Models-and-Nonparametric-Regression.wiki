@@ -155,20 +155,16 @@ $$
 \end{alignat*}
 $$
 
-In the context of Binomial Regression, we plug-in different values of $\beta$'s into the log-likelihood function of Binomial Regression to calculate the respective deviances.
+We plug-in different values of $\beta$'s into the Deviance formula on of Poisson Regression to calculate the respective deviances.
 
-- For the log-likelihood of the Fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$, into the log-likelilhood
+- For the Deviance Fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$
 
-- For the log-likelihood of the Null model, there is no predictor variable, therefore $\beta_0=\eta_i$ for all $i$'s. 
+- For the Deviance of the Null model, there is only one intercept and no predictor variable, therefore we could only estimate the rate $\hat{\lambda}$ as the average of all $y_i$, therefore  $\hat{\lambda}=\overline{y}$.
 
 $$
 \begin{alignat*}{4}
-&& \beta_0&=\eta_i &&\text{$\eta_i$ is the same for all $i$'s} \\ 
-&&        &=ln(\frac{p_i}{1-p_i}) &&\text{$\eta_i$ is the log-odds,} \\
-&&        &                       &&\text{$\therefore$ log-odds is the same for all $i$'s} \\
-&&        &                       &&\text{$\therefore$ $p_i$ is the same for all $i$'s} \\
-&&        &=ln(\frac{p}{1-p})     &&\text{write $p_i$ as $p$ as they are the same} \\
-&&        &=ln(\frac{\overline{y}}{1-\overline{y}})     && \text{where $\overline{y}=\frac{\sum y_i}{\sum n_i}$}\\
+&& \beta_0&=\eta_i && \\ 
+&&        &=ln(\overline{y}) && \\
 \end{alignat*}
 $$
 
