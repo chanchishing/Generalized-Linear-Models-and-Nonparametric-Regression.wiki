@@ -177,8 +177,8 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& d_i &= sign(y_i-\widehat{\lambda_i})\ \sqrt{2\ ( ln(\dfrac{y_i}{\widehat{\lambda_i}})-(y_i-\widehat{\lambda_i}))} && \\
-&& d_i &= sign(y_i-\hat{\lambda_i})\ \sqrt{2\ ( ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i}))} && \\
+&& d_i &= sign(y_i-\widehat{\lambda\ x}_i)\ \sqrt{2\ ( ln(\dfrac{y_i}{\widehat{\lambda_i}})-(y_i-\widehat{\lambda_i}))} && \\
+&& d_i &= sign(y_i-\hat{\lambda\ x}_i)\ \sqrt{2\ ( ln(\dfrac{y_i}{\widehat{\lambda_i}})-(y_i-\widehat{\lambda_i}))} && \\
 \end{alignat*}
 $$
 
