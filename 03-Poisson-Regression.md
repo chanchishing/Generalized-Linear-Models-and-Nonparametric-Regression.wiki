@@ -161,6 +161,14 @@ We plug-in different values of $\beta$'s into the Deviance formula on of Poisson
 
 - For the Deviance Fitted model, we plug in the fitted $\beta$'s, i.e. $\hat{\vec{\beta}}$
 
+$$
+\begin{alignat*}{4}
+&& D_{p}&= -2ln(\hat{\beta}) && \\ 
+&&  &= -2\sum\\limits_{i=1}^n \left[ y_i\ \hat{\eta_i} - e^{\hat{\eta_i}} - ln(y_i !) \right] &&\text{for Poisson Regression, plug in the loglikelhood of Posisson Regression} \\
+\end{alignat*}
+$$
+
+
 - For the Deviance of the Null model, there is only one intercept and no predictor variable, therefore we could only estimate the rate $\hat{\lambda}$ as the average of all $y_i$, therefore  $\hat{\lambda}=\overline{y}$.
 
 $$
@@ -176,8 +184,13 @@ $$
 \end{alignat*}
 $$
 
-- For the log-likelihood of the Saturated model, it is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled.  Because Deviances are defined as a relative measure, we’re measuring differences relative to the Saturated model, and setting the log-likelihood of a Saturated model of zero, it’s similar to setting a reference point at zero.
+- The Deviance  of the Saturated model is a conceptual tool used as a benchmark to compare your actual model against. It uses the maximum number of parameters possible — one for each observation — so that it is over-fitted to give the reproduces the exactly the observed data.  Its log-likelihood is the maximum possible for the data sampled. As in the saturated model each individual data point is used as the estimator, $\hat{\eta_i}= y_i$ for each $i$. 
 
+$$
+\begin{alignat*}{4}
+&& D_{sat}&= -2\sum\\limits_{i=1}^n \left[ y_i\ ln(y_i) - y_i - ln(y_i !) \right] && \\
+\end{alignat*}
+$$
 
 ### GLM Goodness of Fit Test ###
 
