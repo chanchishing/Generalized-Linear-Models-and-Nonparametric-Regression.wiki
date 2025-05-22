@@ -167,7 +167,7 @@ $$
 && & && \\
 && &= \cdots \text{log simplification not shown} \cdots && \\
 && & && \\
-&& &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda_i}})-(y_i-\hat{\lambda_i})    \right]&&  \\
+&& &= 2\sum\\limits_{i=1}^n \left[ y_i\ ln(\dfrac{y_i}{\hat{\lambda}_i})-(y_i-\hat{\lambda}_i)    \right]&&  \\
 && & && \\
 && &\sim \chi^2\left(n-(p+1)\right)
 \end{alignat*}
