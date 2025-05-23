@@ -204,4 +204,12 @@ $$
 
 If there is a large deviance difference between the fitted model and the 'prefect' (yet, overfitted) saturated model, it means there is plenty   of room to improvement in the fit (e.g. adding additional predictors that explain the variability better). So if the $chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
 
-###Pearson's $\Chi^2$ ###
+###Pearson's $\chi^2$ Test###
+
+Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  In general the Pearson's $\chi^2$ statistics for a GLM is
+
+$$
+\begin{alignat*}{4}
+&& \chi^2 &= \sum\limits_{i=1}^n \dfrac{(o_i-E_i)^2}{E_i}&& \\
+\end{alignat*}
+$$
