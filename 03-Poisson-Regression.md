@@ -173,7 +173,7 @@ $$
 \end{alignat*}
 $$
 
-- In can be shown that the Residual Deviance of an individual data point $i$, $d_i$, of the fitted model is as below and $d_i$'s follow the $Normal(0,1)$ distribution :
+- In can be shown that the Residual Deviance of an individual data point $i$, $d_i$, of the fitted model is as below and $d_i$'s asymptotically follow the $Normal(0,1)$ distribution when the sample size is large and number of count is high:
 
 $$
 \begin{alignat*}{4}
@@ -181,7 +181,7 @@ $$
 \end{alignat*}
 $$
 
-
+Therefore if we plot $d_i$ against $\hat{\eta}_i$ and The deviance is roughly symmetric and centered around 0 and no strong structure (funnel shape, curvature, or strong trend) in the plot, it is a good indicator of we have a good fit.
 
 
 ### GLM Goodness of Fit Test ###
