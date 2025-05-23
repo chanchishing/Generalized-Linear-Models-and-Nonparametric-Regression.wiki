@@ -181,7 +181,7 @@ $$
 \end{alignat*}
 $$
 
-Therefore if we plot $d_i$ against $\hat{\eta}_i$ and The deviance is roughly symmetric and centered around 0 and no strong structure (funnel shape, curvature, or strong trend) in the plot, it is a good indicator of we have a good fit.
+>Therefore if we plot $d_i$ against $\hat{\eta}_i$ and the deviance is roughly symmetric and centered around 0 and no strong structure (funnel shape, curvature, or strong trend) in the plot, it is a good indicator of we have a good fit.
 
 
 ### GLM Goodness of Fit Test ###
