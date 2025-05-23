@@ -203,3 +203,5 @@ $$
 $$
 
 If there is a large deviance difference between the fitted model and the 'prefect' (yet, overfitted) saturated model, it means there is plenty   of room to improvement in the fit (e.g. adding additional predictors that explain the variability better). So if the $chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
+
+###Pearson's $\Chi^2$ ###
