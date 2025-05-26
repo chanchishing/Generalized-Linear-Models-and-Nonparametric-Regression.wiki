@@ -277,7 +277,7 @@ $$
 \end{alignat*}
 $$
 
-We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample by dividing the Pearson's $\chi^$-statistics by its degrees of freedoom :
+We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample by dividing the Pearson's $\chi^$-statistics by its degrees of freedom as below, if $\hat{\phi}$ is greater than $1$ we have evidence that there is overdispersion. 
 
 $$
 \begin{alignat*}{4}
@@ -285,3 +285,12 @@ $$
 \end{alignat*}
 $$
 
+To tackle overdispersion we can:
+
+- use Quasilikelihood methods to estimate the dispersion parameter. We can adjust the standard errors by multiplying the squart root of the estimated dispersion parameter
+
+$$
+\begin{alignat*}{4}
+&& \widehat{se(\hat{\beta}_j)} = \widehat{se(\hat{\beta}_j)} \sqrt{\hat{\phi}}&& \\
+\end{alignat*}
+$$ 
