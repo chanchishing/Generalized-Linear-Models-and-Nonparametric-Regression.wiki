@@ -287,10 +287,10 @@ $$
 
 To tackle overdispersion we can:
 
-- use Quasilikelihood methods to estimate the dispersion parameter. We can adjust the standard errors by multiplying the squart root of the estimated dispersion parameter
+- use Quasilikelihood methods to estimate the dispersion parameter. We can adjust the standard errors of the estimated parameters, $\widehat{se(\hat{\beta}_j)}$'s, by multiplying the square root of the estimated dispersion parameter
 
 $$
 \begin{alignat*}{4}
-&& \widehat{se(\hat{\beta}_j)} = \widehat{se(\hat{\beta}_j)} \sqrt{\hat{\phi}}&& \\
+&& \widehat{se_{adj}(\hat{\beta}_j)} = \widehat{se(\hat{\beta}_j)} \sqrt{\hat{\phi}}&& \\
 \end{alignat*}
 $$ 
