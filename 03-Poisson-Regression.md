@@ -268,7 +268,7 @@ $$
 
 #### Detection of Overdispersion ####
 
-Generalize the single parameter model of Poisson Regression to a 2 parameters model with an additional parameter, $\phi$, which is known as the dispersion parameter.
+Generalize the single parameter model of Poisson Regression to a 2 parameters model with an additional parameter, $\phi$, which is known as the dispersion parameter.  If $\phi$ is equal to $1$, the variance is $\lambda$ it is the same as a standard Poisson Regression model.  If $\phi$ is greater than $1$, the variance is inflated to account for overdispersion.
 
 $$
 \begin{alignat*}{4}
@@ -276,3 +276,12 @@ $$
 && Var(Y_i) = \lambda_i\ \phi && \\
 \end{alignat*}
 $$
+
+We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample:
+
+$$
+\begin{alignat*}{4}
+&& \hat{\phi} = \dfrac {\sum\limits_{i=1}^n \dfrac{(y_i-\hat{\lambda}_i)^2}{\hat{\lambda}_i}} {n-(p+1)}&& \\
+\end{alignat*}
+$$
+
