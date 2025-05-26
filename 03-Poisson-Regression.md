@@ -206,11 +206,11 @@ If there is a large deviance difference between the fitted model and the 'prefec
 
 ### Pearson's $\chi^2$ Test ###
 
-Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics for a GLM is
+Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics with degrees of freedom $n-(p+1)$ for a GLM is
 
 $$
 \begin{alignat*}{4}
-&& \chi^2 &= \sum\limits_{i=1}^n \dfrac{(o_i-E_i)^2}{E_i}&& \\
+&& \chi^2\left(n-(P+1)\right) &= \sum\limits_{i=1}^n \dfrac{(o_i-E_i)^2}{E_i}&& \\
 &&        &\text{$o_i$ is the number (count) of observation} && \\
 &&        & \text{$E_i$ is expectation of the count of the assumed distribution of the regression} && \\
 \end{alignat*}
@@ -220,6 +220,6 @@ Therefore the $\chi^2$-statistics for a Poisson Revgression is
 
 $$
 \begin{alignat*}{4}
-&& \chi^2 &= \sum\limits_{i=1}^n \dfrac{(y_i-\hat{\lambda}_i)^2}{\hat{\lambda}_i}&& \\
+&& \chi^2\left(n-(P+1)\right) &= \sum\limits_{i=1}^n \dfrac{(y_i-\hat{\lambda}_i)^2}{\hat{\lambda}_i}&& \\
 \end{alignat*}
 $$
