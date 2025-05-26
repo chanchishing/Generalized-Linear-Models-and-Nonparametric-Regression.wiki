@@ -277,7 +277,7 @@ $$
 \end{alignat*}
 $$
 
-We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample:
+We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample by dividing the Pearson's $\chi^$-statistics by its degrees of freedoom :
 
 $$
 \begin{alignat*}{4}
