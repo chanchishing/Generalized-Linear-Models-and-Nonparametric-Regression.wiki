@@ -206,7 +206,7 @@ If there is a large deviance difference between the fitted model and the 'prefec
 
 ### Pearson's $\chi^2$ Test ###
 
-Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics with degrees of freedom $n-(p+1)$ for a GLM is as below,  If the Pearson's $\chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
+Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics with degrees of freedom $n-(p+1)$ for a GLM is as below.  If the Pearson's $\chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
 
 
 $$
@@ -224,7 +224,7 @@ $$
 \end{alignat*}
 $$
 
-Therefore the $\chi^2$-statistics for a Poisson Revgression is 
+Therefore the Pearson's $\chi^2$-statistics for a Poisson Regression is 
 
 $$
 \begin{alignat*}{4}
