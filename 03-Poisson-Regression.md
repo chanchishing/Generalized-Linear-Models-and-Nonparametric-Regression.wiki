@@ -277,7 +277,7 @@ $$
 \end{alignat*}
 $$
 
-We can estimate $\phi$ using the observed Pearson's $\chi^2$-statistics of sample by dividing the Pearson's $\chi^$-statistics by its degrees of freedom as below, if $\hat{\phi}$ is greater than $1$ we have evidence that there is overdispersion. 
+We can estimate $\phi$ using the observed Pearson's $\chi^2$ -statistics of sample by dividing the Pearson's $\chi^2$-statistics by its degrees of freedom as below, if $\hat{\phi}$ is greater than $1$ we have evidence that there is overdispersion. 
 
 $$
 \begin{alignat*}{4}
@@ -287,10 +287,12 @@ $$
 
 To tackle overdispersion we can:
 
-- use Quasilikelihood methods to estimate the dispersion parameter. We can adjust the standard errors of the estimated parameters, $\widehat{se(\hat{\beta}_j)}$'s, by multiplying the square root of the estimated dispersion parameter
+- use Quasilikelihood methods to estimate the dispersion parameter. We can adjust the standard errors of the estimated parameters, $\widehat{se(\hat{\beta}_j)}$'s, by multiplying the square root of the estimated dispersion parameter.  Note the Quasilikelihood methods does not change the estimates of the regression parameter it only adjust the standard error of the estimated parameters.
 
 $$
 \begin{alignat*}{4}
 && \widehat{se_{adj}(\hat{\beta}_j)} = \widehat{se(\hat{\beta}_j)} \sqrt{\hat{\phi}}&& \\
 \end{alignat*}
-$$ 
+$$
+
+- Use Negative Binomial Regression, unlike the Quasilikelihood methods the Negative Binomial Regression fit the data with a distribution with true mean and dispersion parameters so that we can estimate the $\beta$'s using the true MLE method.
