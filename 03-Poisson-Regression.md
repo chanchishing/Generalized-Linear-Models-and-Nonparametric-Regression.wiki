@@ -240,3 +240,15 @@ $$
 \end{alignat*}
 $$
 
+
+###Overdispresion###
+
+In GLM, we will have ***overdispresion*** when the variance of the count response is greater than the mean:
+
+$$
+\begin{alignat*}{4}
+&& Var(Y_i) &> E(Y_i) && \\
+\end{alignat*}
+$$
+
+
