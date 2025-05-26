@@ -243,7 +243,7 @@ $$
 
 ### Overdispresion ###
 
-In GLM, we will have ***overdispresion*** when the variance of the count response is greater than the mean and it's often detected in Poisson Regression:
+In GLM, we will have ***overdispersion*** when the variance of the count response is greater than the mean and it is needed to check in Poisson Regression the assumed Poisson distribution of Poisson Regression mandated that $E(Y_i)=Var(Y_i)=\lambda_i$ and is often violated:
 
 $$
 \begin{alignat*}{4}
