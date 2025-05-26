@@ -251,16 +251,28 @@ $$
 \end{alignat*}
 $$
 
--**Real overdispersion**:
+**Real overdispersion**:
 
->-Zero Inflation- There are more zero values in the response than the expected from the assumed underlying  distribution (e.g. insurance claims)
+-Zero Inflation- There are more zero values in the response than the expected from the assumed underlying  distribution (e.g. insurance claims)
 
->-Spatial/temporal correlation: Response is dependent on spatial/temporal predictors that is not included in the model
+-Spatial/temporal correlation: Response is dependent on spatial/temporal predictors that is not included in the model
 
 **Apparent overdispersion**: 
 
->-Outliers: outliers due to error in measurements/data collection
+-Outliers: outliers due to error in measurements/data collection
 
->-missing predictors: some explanatory variable is missed in the model
+-Missing predictors: some explanatory variable is missed in the model
 
->-bad link function: wrong link function is used
+-Bad link function: wrong link function is used
+
+
+#### Detection of Overdispersion ####
+
+Generalize the single parameter model of Poisson Regression to a 2 parameters model with an additional parameter, $\phi$, which is known as the dispersion parameter.
+
+$$
+\begin{alignat*}{4}
+&& E(Y_i) = \lambda_i && \\
+&& Var(Y_i) = \lambda_i\ \phi && \\
+\end{alignat*}
+$$
