@@ -215,3 +215,11 @@ $$
 &&        & \text{$E_i$ is expectation of the count of the assumed distribution of the regression} && \\
 \end{alignat*}
 $$
+
+Therefore the $\chi^2$-statistics for a Poisson Revgression is 
+
+$$
+\begin{alignat*}{4}
+&& \chi^2 &= \sum\limits_{i=1}^n \dfrac{(y_i-\hat{\lambda}_i)^2}{\hat{\lambda}_i}&& \\
+\end{alignat*}
+$$
