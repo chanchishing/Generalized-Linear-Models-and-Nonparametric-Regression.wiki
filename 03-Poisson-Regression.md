@@ -231,3 +231,12 @@ $$
 && \chi^2\left(n-(P+1)\right) &= \sum\limits_{i=1}^n \dfrac{(y_i-\hat{\lambda}_i)^2}{\hat{\lambda}_i}&& \\
 \end{alignat*}
 $$
+
+For an individual data-point, $i$, of the regression, we can have the Pearson's Residual as below and $p_i$'s follow the $Normal(0,1)$ distribution when the sample size is large and number of count is high:
+
+$$
+\begin{alignat*}{4}
+&& P_i &= \dfrac{(y_i-\hat{\lambda}_i)^2}{\sqrt{\hat{\lambda}_i}}&& \\
+\end{alignat*}
+$$
+
