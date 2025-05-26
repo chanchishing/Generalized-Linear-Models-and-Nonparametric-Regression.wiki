@@ -206,13 +206,21 @@ If there is a large deviance difference between the fitted model and the 'prefec
 
 ### Pearson's $\chi^2$ Test ###
 
-Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics with degrees of freedom $n-(p+1)$ for a GLM is
+Pearson's $\chi^2$ Test is an alternative to the Deviance test of GLM.  The general form of the Pearson's $\chi^2$ statistics with degrees of freedom $n-(p+1)$ for a GLM is as below,  If the Pearson's $\chi^2$-statistics is large (p-value smaller than $\alpha$), we reject the null hypothesis the model with $p$ parameter adequately fits the data.  
+
 
 $$
 \begin{alignat*}{4}
 && \chi^2\left(n-(P+1)\right) &= \sum\limits_{i=1}^n \dfrac{(o_i-E_i)^2}{E_i}&& \\
 &&        &\text{$o_i$ is the number (count) of observation} && \\
 &&        & \text{$E_i$ is expectation of the count of the assumed distribution of the regression} && \\
+\end{alignat*}
+$$
+
+$$
+\begin{alignat*}{4}
+&& H_0 &: \text{The model with $p$ parameters fits well enough} && \text{vs}\\
+&& H_1 &: \text{The model with $p$ parameters does not fit well enough} && \\
 \end{alignat*}
 $$
 
