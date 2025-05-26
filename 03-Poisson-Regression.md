@@ -236,7 +236,7 @@ For an individual data-point, $i$, of the regression, we can have the Pearson's 
 
 $$
 \begin{alignat*}{4}
-&& P_i &= \dfrac{(y_i-\hat{\lambda}_i)^2}{\sqrt{\hat{\lambda}_i}}&& \\
+&& p_i &= \dfrac{(y_i-\hat{\lambda}_i)^2}{\sqrt{\hat{\lambda}_i}}&& \\
 \end{alignat*}
 $$
 
