@@ -251,4 +251,16 @@ $$
 \end{alignat*}
 $$
 
+-**Real overdispersion**:
 
+>-Zero Inflation- There are more zero values in the response than the expected from the assumed underlying  distribution (e.g. insurance claims)
+
+>-Spatial/temporal correlation: Response is dependent on spatial/temporal predictors that is not included in the model
+
+**Apparent overdispersion**: 
+
+>-Outliers: outliers due to error in measurements/data collection
+
+>-missing predictors: some explanatory variable is missed in the model
+
+>-bad link function: wrong link function is used
