@@ -57,7 +57,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& &= \dfrac{\dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})Y_i}{} && \\
+&& &= \dfrac{\dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})Y_i}{\dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})} && \\
 \end{alignat*}
 $$ 
 
