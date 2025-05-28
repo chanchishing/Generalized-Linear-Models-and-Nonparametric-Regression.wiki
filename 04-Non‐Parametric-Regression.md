@@ -20,9 +20,11 @@ $$
 && Y & \sim N(f(x_1),\sigma^2I_n)&&\\
 && & &\\
 && &\text{$Y$ is the vector of response is normally distributed, which has a mean of described by an arbitrary function $f(x_1)$,}  && \\
-&& &\text{where $x_1 \in [-1,1]$ as $f(x)$. And in parametric regression we will estimate $f(x_1)$ instead of $\beta$'s} && \\
-&& &\text{As $f(x)$ can be of any form, to describe the shape $f(x)$ we will need infinite number of parameters}  && \\
+&& &\text{where $x_1 \in [-1,1]$ as $f(x_1)$. And in parametric regression we will estimate $f(x_1)$ instead of $\beta$'s} && \\
+&& &\text{As $f(x_1)$ can be of any form, to describe the shape $f(x_1)$ we will need infinite number of parameters}  && \\
 && &\text{$\sigma^2I_n$ is the variance-covariance matrix, with a constant variance $\sigma^2$ along the} && \\
 && &\text{diagonal and $0$'s covariance between the predictors}  && \\
 \end{alignat*}
 $$ 
+
+We can think of in parametric regression, we fixed $f(x_1)$ beforehand  (e.g. for Poisson Regression we fix $f(x_1)=\exp(\beta0 +\beta_1x_1 + \cdots + \beta_px_p)$ ) and then find the $\beta's$ by MLE. But in Non-Parametric Regression we does not fix $f(x_1)$ but try to learn/estimate what it is from the data. 
