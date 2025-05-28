@@ -29,4 +29,4 @@ $$
 
 We can think of in parametric regression, we fixed $f(x_1)$ beforehand  (e.g. for Poisson Regression we fix $f(x_1)=\exp(\beta0 +\beta_1x_1 + \cdots + \beta_px_p)$ ) and then find the $\beta's$ by MLE. But in Non-Parametric Regression we does not fix $f(x_1)$ but try to learn/estimate what it is from the data. 
 
-The Non-Parametric approach has the advantage of being flexible and making less distributional assumption.  However, it is less effecient when the structure of the relationship of the predictors and the response is already known and Non-parametric regression are more difficult to interpret. 
+The Non-Parametric approach has the advantage of being flexible and making less distributional assumption.  However, it is less effecient when the structure of the relationship of the predictors and the response is already known and Non-parametric regression are more difficult to interpret regression parameters. 
