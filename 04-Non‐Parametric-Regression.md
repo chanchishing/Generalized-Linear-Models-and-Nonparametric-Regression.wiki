@@ -1,6 +1,6 @@
 ### Non-Parametric Regression ###
 
-A parametric statistical model is a family of probability distribution with a finite set of parameters.  For example the normal regression model as written below, it as $p+1$ elements in the $\beta$ vector and $1$ parameter in the variance-covariance matrix.  The total number of parameters to estimate in the model is p+2 and it is fixed.
+A parametric statistical model is a family of probability distribution with a finite set of parameters.  For example the normal regression model as written below, it as $p+1$ elements in the $\beta$ vector and $1$ parameter in the variance-covariance matrix.  The total number of parameters to estimate in the model is **finite** (p+2) and fixed.
 
 $$
 \begin{alignat*}{4}
