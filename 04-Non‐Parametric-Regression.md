@@ -29,4 +29,22 @@ $$
 
 We can think of in parametric regression, we fixed $f(x_1)$ beforehand  (e.g. for Poisson Regression we fix $f(x_1)=\exp(\beta0 +\beta_1x_1 + \cdots + \beta_px_p)$ ) and then find the $\beta's$ by MLE. But in Non-Parametric Regression we does not fix $f(x_1)$ but try to learn/estimate what it is from the data. 
 
-The Non-Parametric approach has the advantage of being flexible and making less distributional assumption.  However, it is less effecient when the structure of the relationship of the predictors and the response is already known and Non-parametric regression are more difficult to interpret regression parameters. 
+The Non-Parametric approach has the advantage of being flexible and making less distributional assumption.  However, it is less efficient when the structure of the relationship of the predictors and the response is already known and Non-parametric regression are more difficult to interpret regression parameters. 
+
+### Kernel Estimators ###
+
+A Kernel Estimator can be understood as a simple weighted local moving average of the response. We can think of our model as a response equal to some unknown function of a predictor $f(x_i)$ plus some noise $\epsilon$. $f(x_i)$ is not fixed and we will need to estimate it.
+
+$$
+\begin{alignat*}{4}
+&& Y_i &= f(x_i) + \epsilon &&, \epsilon \sim N(0,\sigma^2)\\
+\end{alignat*}
+$$ 
+
+The Kernel Estimator estimates $f(x)$ in the following way:
+
+$$
+\begin{alignat*}{4}
+&& \hat{f}_\lambda(x)&= \dfrac {\dfrac{1}{n\lambda} \sum_{i=1}^n  } {demonitor} && \\
+\end{alignat*}
+$$ 
