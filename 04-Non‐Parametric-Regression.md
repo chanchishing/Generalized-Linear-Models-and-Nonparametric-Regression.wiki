@@ -49,7 +49,7 @@ $$
 \end{alignat*}
 $$ 
 
-$K$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole domain of $K(x)$. Some commonly used kernels are listed as below
+$K(x)$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole domain of $K(x)$. Some commonly used kernels are listed as below (Note: In estimating $f(x)$, the result of the estimation is not very senstive to the choice of kernel function):
 
 - Uniform/rectangular Kernel:
 
