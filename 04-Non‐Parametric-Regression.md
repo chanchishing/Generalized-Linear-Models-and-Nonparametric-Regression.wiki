@@ -97,4 +97,4 @@ $$
 \end{alignat*}
 $$ 
 
-Note the first term $\dfrac{1}{n} \sum\limits_{i=1}^n(Y_i-f(x_i))^2$ is actually the MSE, if we just minimise only the MSE part of the above (.i.e. MSE=0), we will get $\hat{f}(x_i)=y_i$ and the resultant $$\hat{f}(x_i)$ is just an interpolate of $y_i$ 
+Note the first term $\dfrac{1}{n} \sum\limits_{i=1}^n(Y_i-f(x_i))^2$ is actually the MSE, if we just minimise only the MSE part of the above (i.e. MSE=0), we will get $\hat{f}(x_i)=y_i$ which means $\hat{f}(x_i)$ is just each of $y_i$'s and it overfits the data. 
