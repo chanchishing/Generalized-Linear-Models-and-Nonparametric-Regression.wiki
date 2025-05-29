@@ -45,18 +45,6 @@ The Kernel Estimator estimates $f(x)$ in the following way:
 
 $$
 \begin{alignat*}{4}
-&& \hat{f}_\lambda(x)&= \dfrac {} {demonitor} && \\
-\end{alignat*}
-$$ 
-
-$$
-\begin{alignat*}{4}
-&& &= \dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})Y_i && \\
-\end{alignat*}
-$$ 
-
-$$
-\begin{alignat*}{4}
 && \hat{f_\lambda}(x) &= \dfrac{\dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})Y_i}{\dfrac{1} {n\lambda} \sum\limits_{i=1}^n K (\dfrac{x-x_i}{\lambda})} && \\
 \end{alignat*}
 $$ 
