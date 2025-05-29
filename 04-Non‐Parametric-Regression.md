@@ -93,7 +93,7 @@ Given the model $Y_i = f(x_i) + \epsilon_i$, in Smoothing Splines we choose $\ha
 
 $$
 \begin{alignat*}{4}
-&&  &\dfrac{1}{n} \sum\limits_{i=1}^n(Y_i-f(x_i))^2 +\lambda \int[f''(x)]^2 dx && \\
+&&  &\overbrace{\dfrac{1}{n} \sum\limits_{i=1}^n(Y_i-f(x_i))^2}^{\text{MSE to fit the data}} + \underbrace{\lambda \int[f''(x)]^2 dx}_{\textit{smoothness}}&& \\
 \end{alignat*}
 $$ 
 
