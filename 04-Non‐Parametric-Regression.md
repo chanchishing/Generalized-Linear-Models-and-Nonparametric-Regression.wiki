@@ -89,7 +89,7 @@ $$
 
 ### Smoothing Splines ###
 
-Given the model $Y_i = f(x_i) + \epsilon_i$, we choose $\hat{f}$ that minimise the below:
+Given the model $Y_i = f(x_i) + \epsilon_i$, in Smoothing Splines we choose $\hat{f}$ that minimise the below:
 
 $$
 \begin{alignat*}{4}
