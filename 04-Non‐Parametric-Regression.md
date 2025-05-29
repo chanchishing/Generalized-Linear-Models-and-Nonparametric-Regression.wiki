@@ -49,7 +49,9 @@ $$
 \end{alignat*}
 $$ 
 
-$K(x)$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole domain of $K(x)$. Some commonly used kernels are listed as below (Note: In estimating $f(x)$, the result of the estimation is not very senstive to the choice of kernel function):
+$K(x)$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole domain of $K(x)$. Some commonly used kernels are listed as below:
+
+(Note: In estimating $f(x)$, the result of the estimation is not very sensitive to the choice of kernel function)
 
 - Uniform/rectangular Kernel:
 
@@ -74,6 +76,8 @@ $$
 && K(x) &= \dfrac{3}{4} (1-x^2) &&, -1 \ge x \le 1  \\
 \end{alignat*}
 $$ 
+
+$\lambda$ is the bandwidth or smoothing parameters of the estimation.  It controls the smoothness of bumpiness of the estimated $\hat{f}$-function.  A larger $\lambda$ will give a smoother $\hat{f}$.
 
 The estimator $\hat{f_\lambda}(x)$ can be thought as a weighted average of the response $Y$.  If we define $w_i$ as below and it is the weight of each data point:
 
