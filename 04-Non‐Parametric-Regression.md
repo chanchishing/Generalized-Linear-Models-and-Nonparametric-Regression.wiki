@@ -71,7 +71,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& K(x) &= \dfrac{3}{4} {(1-x)}^2 &&, -1 \ge x \le 1  \\
+&& K(x) &= \dfrac{3}{4} (1-x^2) &&, -1 \ge x \le 1  \\
 \end{alignat*}
 $$ 
 
