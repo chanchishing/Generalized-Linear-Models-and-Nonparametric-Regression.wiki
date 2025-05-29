@@ -49,3 +49,12 @@ $$
 \end{alignat*}
 $$ 
 
+$K$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole support of $K(x)$. 
+
+The estimator $\hat{f_\lambda}(x)$ can be thought as a weighted average of the response $Y$.  If we define $w_i$ as below and it is the weight of each data point:
+
+$$
+\begin{alignat*}{4}
+&& w_i &= \dfrac {1} {\lambda} K(\dfrac {x-x_i} {\lambda}) && \\
+\end{alignat*}
+$$ 
