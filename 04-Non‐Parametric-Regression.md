@@ -49,7 +49,31 @@ $$
 \end{alignat*}
 $$ 
 
-$K$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole support of $K(x)$. 
+$K$ is called a kernel function. It is a nonnegative real-valued function that $K(x)=K(-x)$ for all values of x (symmetry) and $\int K(x)dx =1$ for the whole domain of $K(x)$. Some commonly used kernels are listed as below
+
+- Uniform/rectangular Kernel:
+
+$$
+\begin{alignat*}{4}
+&& K(x) &= \dfrac {1} {2} &&, -1 \ge x \le 1 \\
+\end{alignat*}
+$$ 
+
+- Gaussian/Normal Kernel:
+
+$$
+\begin{alignat*}{4}
+&& K(x) &= \dfrac {1} {\sqrt{2\pi}} \exp(-\dfrac{x^2}{2}) &&, -\infty \gt x \lt \infty \\
+\end{alignat*}
+$$ 
+
+- Epanechnikov Kernel:
+
+$$
+\begin{alignat*}{4}
+&& K(x) &= \dfrac{3}{4} {(1-x)}^2 &&, -1 \ge x \le 1  \\
+\end{alignat*}
+$$ 
 
 The estimator $\hat{f_\lambda}(x)$ can be thought as a weighted average of the response $Y$.  If we define $w_i$ as below and it is the weight of each data point:
 
