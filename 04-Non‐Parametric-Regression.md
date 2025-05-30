@@ -116,7 +116,7 @@ $$
 \end{alignat*}
 $$
 
-If we approximate $f(x)$ by a Taylor Expansion at a arbitrary point $x_0$ and treat each of the $n$ th-derivative of f(x) diviede by $n!$ term as $\beta_n$ of regression parameter, we may consider we are looking into linear regression again:
+If we approximate $f(x)$ by a Taylor Expansion at a arbitrary point $x_0$ and treat each of the $n$ th-derivative of f(x) divided by $n!$ term as $\beta_n$ of regression parameter, we may consider we are looking into a linear regression probelm again:
 
 $$
 \begin{alignat*}{4}
