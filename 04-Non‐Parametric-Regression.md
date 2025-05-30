@@ -138,8 +138,11 @@ The above method need to move $x_0$ across the $x$ domain of $f(x)$.  It turns o
 
 $$
 \begin{alignat*}{4}
-&& MSE_{Taylor}^w &= \dfrac{1}{n} \sum\limits_{i=1}^n w_i(x-x_0)\ \left(Y_i- \sum\limits_{j=0}^p \beta_j(x-x_0)^p \right)^2 && \\
+&& MSE_{Taylor}^w =& \dfrac{1}{n} \sum\limits_{i=1}^n w_i(x-x_0)\ \left(Y_i- \sum\limits_{j=0}^p \beta_j(x-x_0)^p \right)^2 && \\
 && where &  && \\
-&& w_i(x) &=  && \\
+&& w_i(x) =&\begin{cases}
+               (1-\lvert x\rvert^3)^3 && if \lvert x \rvert \lt 1\\
+               1 && if  \lvert x \rvert \ge 1\\
+            \end{cases}
 \end{alignat*}
 $$
