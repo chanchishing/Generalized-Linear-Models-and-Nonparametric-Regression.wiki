@@ -108,7 +108,7 @@ The solution to the above will result a $\hat{f}(x_i)$ in a from call **Cubic Sm
 
 ### Loess: Locally Estimated Scatterplot Smoothing ###
 
-We write $f(x)$ as a Taylor Expansion and treat each of the $n$th-derative of f(x) by $n!$ as $\beta_n$:
+We write $f(x)$ as a Taylor Expansion and treat each of the $n$ th-derivative of f(x) diviede by $n!$ term as $\beta_n$:
 
 $$
 \begin{alignat*}{4}
