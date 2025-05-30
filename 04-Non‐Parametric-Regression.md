@@ -132,5 +132,12 @@ $$
 \end{alignat*}
 $$
 
-We could approximate $f(x)$ by just do a linear approximation. Sometimes there's a quadratic approximation (i.e. p=2) that depends on the algorithm, but usually it's a pretty low order approximation. But the idea is that we really restrict the window around $x_0$, so we only take relatively few points in a very small window, and use those points to estimate the linear fit close to those points and then we move across the whole $x$ domain. Note that if $p$ is equal to zero, so you just have a constant term, then the lowest method is equivalent to the kernel estimator.
+We could approximate $f(x)$ by just do a linear approximation. Sometimes there's a quadratic approximation (i.e. p=2) that depends on the algorithm, but usually it's a pretty low order approximation. But the idea is that we really restrict the window around $x_0$, so we only take relatively few points in a very small window, and use those points to estimate the linear fit close to those points and then we move across the whole $x$ domain. Note that if $p$ is equal to zero, so you just have a constant term, then the loess method is equivalent to the kernel estimator.
 
+The above method need to move $x_0$ across the $x$ domain of $f(x)$.  It turns out that we can fix this problem and use only data points close to $x_0$ by modifying our MSE using the Taylor expansion here to weight points close to $x_0$ more heavily than points far away from $x_0$.  
+
+$$
+\begin{alignat*}{4}
+&& MSE_{Taylor}^w = \dfrac{1}{n} \sum\limits_{i=1}^n w_i(x-x_0)\ \left(Y_i- \sum\limits_{j=0}^p \beta_j(x-x_0)^p \right)^2 && \\
+\end{alignat*}
+$$
