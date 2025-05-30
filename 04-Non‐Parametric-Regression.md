@@ -124,11 +124,13 @@ $$
 \end{alignat*}
 $$ 
 
-The MSE of the "Taylor"-transformed Regression would looklike.
+The MSE of the "Taylor"-transformed Regression would look like the MSE of a linear regression, therefore we could find $\beta_j$'s of  using methods similar to finding the $\beta$'s to linear regression.
 
 $$
 \begin{alignat*}{4}
-&& MSE_{Taylor} = \dfrac{1}{n} \sum\limits_{i=1}^n \left(Y_i- \sum\limits_{j=1}^p \beta_j(x-x_0)^p \right)^2 && \\
+&& MSE_{Taylor} = \dfrac{1}{n} \sum\limits_{i=1}^n \left(Y_i- \sum\limits_{j=0}^p \beta_j(x-x_0)^p \right)^2 && \text{where } \beta_j=\dfrac{f^j(x)}{j!}\\
 \end{alignat*}
 $$
+
+We could approximate $f(x)$ by just do a linear approximation. Sometimes there's a quadratic approximation (i.e. j=2) that depends on the algorithm, but usually it's a pretty low order approximation. But the idea is that we really restrict the window around $x_0$, so we only take relatively few points in a very small window, and use those points to estimate the linear fit close to those points and then we move across the whole $x$ domain. Note that if $j$ is equal to zero, so you just have a constant term, then the lowest method is equivalent to the kernel estimator.
 
