@@ -112,6 +112,6 @@ We write $f(x)$ as a Taylor Expansion and treat each of the $n$th-derative of f(
 
 $$
 \begin{alignat*}{4}
-&& f(x) &\approx  && f(x_0) + \dfrac{f'(x_0)}{1!}(x-x_0) + \dfrac{f''(x_0)}{2!}(x-x_0)^2 + \dfrac{f'''(x_0)}{3!}(x-x_0)^3 +\cdots+ \dfrac{f^{p}(x_0)}{p!}(x-x_0)^p\\
+&& f(x) &\approx  && \underbrace{f(x_0)}_{\beta_0} + \underbrace{\dfrac{f'(x_0)}{1!}}(x-x_0) + \dfrac{f''(x_0)}{2!}(x-x_0)^2 + \dfrac{f'''(x_0)}{3!}(x-x_0)^3 +\cdots+ \dfrac{f^{p}(x_0)}{p!}(x-x_0)^p\\
 \end{alignat*}
 $$ 
