@@ -104,3 +104,14 @@ The second term is control the smoothness of of $\hat{f}$.  Recall from calculus
 The $\lambda$ in the smoothness term controls how much we want the smoothness term to minimise the overall curvature. When $\lambda=0$, there is no penalty, we will have a over-fitted $\hat{f}(x_i)$ as discussed above.  When $\lambda\rightarrow\infty$, $\hat{f}(x_i)$ will have low curvature and tends towards a straight line.
 
 The solution to the above will result a $\hat{f}(x_i)$ in a from call **Cubic Smoothing Spline**.  A Spline is a piece wise function, where each segment of is a polynomial, Splines are meant to be continuous and have continuous derivatives. A Cubic Spline the polynomial of each segment of the Spline is in degree 3.
+
+
+### Loess: Locally Estimated Scatterplot Smoothing ###
+
+We write $f(x)$ as a Taylor Expansion and treat each of the $n$th-derative of f(x) by $n!$ as $\beta_n$:
+
+$$
+\begin{alignat*}{4}
+&& f(x) &\approx  && f(x_0) + \dfrac{f'(x_0)}{1!}(x-x_0) + \dfrac{f''(x_0)}{2!}(x-x_0)^2 + \dfrac{f'''(x_0)}{3!}(x-x_0)^3 +\cdots+ \dfrac{f^{p}(x_0)}{p!}(x-x_0)^p\\
+\end{alignat*}
+$$ 
