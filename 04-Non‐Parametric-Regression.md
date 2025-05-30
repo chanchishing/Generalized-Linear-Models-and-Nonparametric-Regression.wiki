@@ -108,7 +108,15 @@ The solution to the above will result a $\hat{f}(x_i)$ in a from call **Cubic Sm
 
 ### Loess: Locally Estimated Scatterplot Smoothing ###
 
-We write $f(x)$ as a Taylor Expansion and treat each of the $n$ th-derivative of f(x) diviede by $n!$ term as $\beta_n$:
+As discussed above, when doing regression in general, we can think of we are given the model $Y_i = f(x_i) + \epsilon_i$, we then find a $\hat{f}(x)$ that minimise the MSE:
+
+$$
+\begin{alignat*}{4}
+&& MSE = \dfrac{1}{n} \sum\limits_{i=1}^n(Y_i-f(x_i))^2 && \\
+\end{alignat*}
+$$
+
+If we write $f(x)$ as a Taylor Expansion at a arbitrary point $x_0$ and treat each of the $n$ th-derivative of f(x) diviede by $n!$ term as $\beta_n$:
 
 $$
 \begin{alignat*}{4}
