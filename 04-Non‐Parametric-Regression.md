@@ -117,5 +117,5 @@ $$
 $$ 
 
 $$
-f(x) \approx \underbrace{f(x_0)}_{\beta_0} + \overbrace{\dfrac{f'(x_0)}{1!}}^{\beta_1}(x-x_0) + \dfrac{f''(x_0)}{2!}(x-x_0)^2 + \dfrac{f'''(x_0)}{3!}(x-x_0)^3 +\cdots+ \dfrac{f^{p}(x_0)}{p!}(x-x_0)^p
+f(x) \approx \underbrace{f(x_0)}_{\beta_0} + \overbrace{\frac{f'(x_0)}{1!}}^{\beta_1}(x-x_0) +  \overbrace{\frac{f''(x_0)}{2!}}^{\beta_2} (x-x_0)^2 + \frac{f'''(x_0)}{3!}(x-x_0)^3 +\cdots+ \frac{f^{p}(x_0)}{p!}(x-x_0)^p
 $$
