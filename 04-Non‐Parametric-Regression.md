@@ -128,7 +128,7 @@ The MSE of the "Taylor"-transformed Regression would looklike.
 
 $$
 \begin{alignat*}{4}
-&& MSE_{Taylor} = \dfrac{1}{n} \sum\limits_{i=1}^n \left(Y_i- \sum\limits_{i=1}^p \beta_j(x-x_0)^p \right)^2 && \\
+&& MSE_{Taylor} = \dfrac{1}{n} \sum\limits_{i=1}^n \left(Y_i- \sum\limits_{j=1}^p \beta_j(x-x_0)^p \right)^2 && \\
 \end{alignat*}
 $$
 
