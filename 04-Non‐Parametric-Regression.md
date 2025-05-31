@@ -142,7 +142,7 @@ $$
 && where &  && \\
 && w_i(x) =&\begin{cases}
                (1-\lvert x\rvert^3)^3 && if \lvert x \rvert \lt 1\\
-               1 && if  \lvert x \rvert \ge 1\\
+               0 && if  \lvert x \rvert \ge 1\\
             \end{cases}
 \end{alignat*}
 $$
