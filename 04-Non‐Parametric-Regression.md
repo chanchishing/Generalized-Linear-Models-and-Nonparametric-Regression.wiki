@@ -146,3 +146,5 @@ $$
             \end{cases}
 \end{alignat*}
 $$
+
+Since Loess models are non-parametric and locally weighted, standard methods for estimating uncertainty (like in linear regression) do not directly apply. However, uncertainty can still be quantified using resampling or asymptotic approximations.
