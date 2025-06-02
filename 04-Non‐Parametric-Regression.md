@@ -87,6 +87,9 @@ $$
 \end{alignat*}
 $$ 
 
+
+In ```R```, we could use the ```ksmooth()``` to do get a list y-values of kernel smoothed y-values based on function input parameters.
+
 ### Smoothing Splines ###
 
 Given the model $Y_i = f(x_i) + \epsilon_i$, in Smoothing Splines we choose $\hat{f}$ that minimise the below:
