@@ -150,3 +150,5 @@ $$
 $$
 
 Since Loess models are non-parametric and locally weighted, standard methods for estimating uncertainty (like in linear regression) do not directly apply. However, uncertainty can still be quantified using resampling or asymptotic approximations.
+
+In ```R```, we could use the ```geom_smooth()``` function of ```ggplot2``` to plot loess fit but this method does not return the fitted model.  If we want a fitted loess model, we will have to use the ```loess()``` method.
