@@ -105,6 +105,8 @@ The $\lambda$ in the smoothness term controls how much we want the smoothness te
 
 The solution to the above will result a $\hat{f}(x_i)$ in a from call **Cubic Smoothing Spline**.  A Spline is a piece wise function, where each segment of is a polynomial, Splines are meant to be continuous and have continuous derivatives. A Cubic Spline the polynomial of each segment of the Spline is in degree 3.
 
+In ```R```, we could use the ```smooth.spline()``` to do Smoothing Splines Regression.  The ```spar``` parameter of ```smooth.spline()``` is related to $\lambda$. 
+
 
 ### Loess: Locally Estimated Scatterplot Smoothing ###
 
