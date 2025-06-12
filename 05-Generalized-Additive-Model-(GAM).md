@@ -21,7 +21,7 @@ $$
 
 Estimation of the above is complicated $\hat{f}(\vec{x})$.
 
-In Generalized Additive Model (GAM), we simplify the above and assume the response is depend on the sum of individual function applied on each predictors and the function for each predictors can be different and non-linear. 
+In Generalized Additive Model (GAM), we simplify the above and assume the expectation of response is depend on the sum of individual function applied on each predictors and the function for each predictors can be different and non-linear. 
 
 $$
 \begin{alignat*}{4}
