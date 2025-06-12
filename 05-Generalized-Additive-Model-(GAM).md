@@ -14,11 +14,12 @@ $$
 \end{alignat*}
 $$ 
 
-We can estimate $f(\vec{x})$ as
+We can estimate $f(\vec{x})$ as below, which is very similar to the Kenrel estimator of a single variable of Kernel-Smooth
 
 $$
 \begin{alignat*}{4}
 && \hat{f}(\vec{x}) &= \sum\limits_{i=1}^{n} \dfrac{K_H(\vec{x}-\vec{x}_i)y_i} { \sum\limits_i^n K_H(\vec{x}-\vec{x}_i) } && \\
+&& \text{where} & K_H() \text{is a multi
 \end{alignat*}
 $$ 
 
