@@ -1,15 +1,8 @@
-In Generalized Additive Model (GAM), we assume the response is depend on the sum of individual function applied on each predictors and the function for each predictors can be different and non-linear. 
+We can think of our response $Y$ is the output of a function taking all the predictors as the input:
 
 $$
 \begin{alignat*}{4}
-&& Y_i &= f_1(x_{i,1}) + f_2(x_{i,2}) + \cdots + f_p(x_{i,p}) + \epsilon_i &&\\
-\end{alignat*}
-$$ 
-
-It can be shown that if we have a model:
-
-$$
-\begin{alignat*}{4}
+&& Y_i &= f(x_{i,1},\cdots,x_{p,1}) && \\
 && Y_i &= f(\vec{x}_{i}) + \epsilon_i && \text{where $\vec{x}_i$ is the i-th covariate class}\\
 \end{alignat*}
 $$ 
@@ -26,5 +19,14 @@ $$
 \end{alignat*}
 $$ 
 
+Estimation of the above is complicated $\hat{f}(\vec{x})$.
+
+In Generalized Additive Model (GAM), we simplify the above and assume the response is depend on the sum of individual function applied on each predictors and the function for each predictors can be different and non-linear. 
+
+$$
+\begin{alignat*}{4}
+&& E(Y_i) &= \beta_0 + f_1(x_{i,1}) + f_2(x_{i,2}) + \cdots + f_p(x_{i,p}) &&\\
+\end{alignat*}
+$$ 
 
 
