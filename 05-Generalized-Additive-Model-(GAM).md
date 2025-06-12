@@ -29,4 +29,13 @@ $$
 \end{alignat*}
 $$ 
 
+Note: the above can be easily be modified to adapt to different situation of our study:
+
+$$
+\begin{alignat*}{4}
+&& E(Y_i) &= \beta_0 + \beta_1 x_{i,1} + f_2(x_{i,2}) + \cdots + f_p(x_{i,p}) &&\text{$x_1$ is categorical or linearly related to the response}\\
+&& E(Y_i) &= \beta_0 + \beta_1 x_{i,1} + f_2(x_{i,2}) + f_{1,2}(x_{i,1}x_{i,2}) &&\text{$x_1$ and $x_2$ has interaction}\\
+&& log(\lambda_i) &= \beta_0 + \beta_1 x_{i,1} + f_2(x_{i,2}) + \cdots + f_p(x_{i,p}) &&\text{adapt to non-normal response similar to GLM (for example Poisson)}\\
+\end{alignat*}
+$$ 
 
