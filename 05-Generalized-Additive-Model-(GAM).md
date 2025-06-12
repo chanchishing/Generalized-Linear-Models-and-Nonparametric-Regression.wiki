@@ -18,9 +18,9 @@ We can estimate $f(\vec{x}$ as
 
 $$
 \begin{alignat*}{4}
-&& \hat{f}(\vec{x}) &= \sum\limits_{i=1}^{n} \dfrac{K_H(\vec{x}-{x}_i)y_i} { \sum\limits_i^n K_H(\vec{x}-\vec{x}_i) } && \\
+&& \hat{f}(\vec{x}) &= \sum\limits_{i=1}^{n} \dfrac{K_H(\vec{x}-\vec{x}_i)y_i} { \sum\limits_i^n K_H(\vec{x}-\vec{x}_i) } && \\
 \end{alignat*}
 $$ 
 
-${\sum_{i=1}^n}K_H(\vec{x}-\vec{x}_i)$
+
 
