@@ -6,7 +6,7 @@ $$
 \end{alignat*}
 $$ 
 
-It can be shown that if we have a model
+It can be shown that if we have a model:
 
 $$
 \begin{alignat*}{4}
@@ -18,12 +18,9 @@ We can estimate $f(\vec{x}$ as
 
 $$
 \begin{alignat*}{4}
-&& \hat{f}(\vec{x}) &= \sum\limits_{i=1}^{n} \dfrac{K_H(\vec{x}-{x}_i)y_i} {{\sum_{i=1}^n}K_H(\vec{x}-\vec{x}_i)} && \\
+&& \hat{f}(\vec{x}) &= \sum\limits_{i=1}^{n} \dfrac{K_H(\vec{x}-{x}_i)y_i} { \sum\limits_i^n K_H(\vec{x}-\vec{x}_i) } && \\
 \end{alignat*}
 $$ 
 
 ${\sum_{i=1}^n}K_H(\vec{x}-\vec{x}_i)$
-
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
