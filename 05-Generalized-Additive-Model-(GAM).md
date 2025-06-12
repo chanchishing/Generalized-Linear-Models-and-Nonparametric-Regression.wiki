@@ -14,7 +14,7 @@ $$
 \end{alignat*}
 $$ 
 
-We can estimate $f(\vec{x}$ as
+We can estimate $f(\vec{x})$ as
 
 $$
 \begin{alignat*}{4}
