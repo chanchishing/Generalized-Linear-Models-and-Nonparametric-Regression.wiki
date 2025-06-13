@@ -50,9 +50,13 @@ So if we look at the marginal relationship between a predictor and the smooth, i
 
 ### Hypothesis tests (F-tests) in GAM ```summary()``` ###
 
+The ```summary()``` output of  ```mgcv``` package of a GAM model provides the approximate F-test p-value to test whether the smooth terms should stay smoothed or not.
+
 $$
 \begin{alignat*}{4}
 && H_0 &: \text{the given smooth term is zero (i.e. it is linear)}  && vs \\
 && H_1 &: \text{the given smooth term is not zero (i.e. it is non-linear)} &&\\
 \end{alignat*}
 $$ 
+
+if a p-value associated with a smooth term is extremely small that would provide some evidence that the term should stay smoothed rather than linear (reject $H_0$)
