@@ -43,7 +43,7 @@ $$
 
 ### Effective degrees of freedom of GAM ###
 
-In GAM, the ***effective degrees of freedom (edf)*** is analogous to the degrees of freedom of standard linear regression and it is reported in the ```summary()``` method in R of the a GAM model (using  the ```mgcv``` package). If a smooth term has an edf "close to 1" in a GAM model then that term should enter linearly into the model.  Note what "close to 1" means in the GAM context, there is no hard cut off value. So it's always a good idea to accompany this numerical evaluation with a graphical one, such as a plot of the smooth. 
+In GAM, the ***effective degrees of freedom (edf)*** is analogous to the degrees of freedom of standard linear regression and it is reported in the ```summary()``` method in R of the a GAM model (using  the ```mgcv``` package). If a smooth term has an edf "close to 1" in a GAM model then that term should enter linearly into the model.  Note what "close to 1" means in the GAM context, there is no hard definitive cut off value. So it's always a good idea to accompany this numerical evaluation with a graphical one, such as a plot of the smooth. 
 
 So if we look at the marginal relationship between a predictor and the smooth, if we see something that looks roughly linear (or we could draw a straight line within the confidence band of the smooth) and we also have an edf close to 1, both of these things together should provide some evidence the predictor should enter the model in a linear way.
 
