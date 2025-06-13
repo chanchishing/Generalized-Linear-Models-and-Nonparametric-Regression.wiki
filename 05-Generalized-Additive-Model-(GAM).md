@@ -48,7 +48,7 @@ In GAM, the ***effective degrees of freedom (edf)*** is analogous to the degrees
 So if we look at the marginal relationship between a predictor and the smooth, if we see something that looks roughly linear (or we could draw a straight line within the confidence band of the smooth) and we also have an edf close to 1, both of these things together should provide some evidence the predictor should enter the model in a linear way.
 
 
-### Hypothesis tests (F-tests) in GAM ```summary()``` ###
+### Hypothesis tests (F-tests) and $R^2$ in GAM ```summary()``` Output ###
 
 The ```summary()``` output of  ```mgcv``` package of a GAM model provides the approximate F-test p-value to test whether the smooth terms should stay smoothed or not.
 
