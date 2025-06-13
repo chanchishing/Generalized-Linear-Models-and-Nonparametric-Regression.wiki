@@ -61,4 +61,4 @@ $$
 
 if a p-value associated with a smooth term is extremely small that would provide some evidence that the term should stay smoothed rather than linear (reject $H_0$)
 
-The GAM ```summary()``` output also gives the $R^2$ (deviance explained) and $R^2_a$  (adjusted deviance explained), which can be interpret in same say as GLM.
+The GAM ```summary()``` output also gives the $R^2$ (deviance explained) and $R^2_a$  (adjusted deviance explained), which can be interpret in same say as standard linear model.
