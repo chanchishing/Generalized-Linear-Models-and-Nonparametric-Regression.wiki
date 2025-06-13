@@ -52,7 +52,7 @@ So if we look at the marginal relationship between a predictor and the smooth, i
 
 $$
 \begin{alignat*}{4}
-&& H_0 &: \text{the given smooth term is zero (i.e. it is linear)}  &&\\
+&& H_0 &: \text{the given smooth term is zero (i.e. it is linear)}  && vs \\
 && H_1 &: \text{the given smooth term is not zero (i.e. it is non-linear)} &&\\
 \end{alignat*}
 $$ 
