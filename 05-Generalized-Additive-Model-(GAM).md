@@ -31,7 +31,7 @@ $$
 \end{alignat*}
 $$ 
 
-Note: the above can be easily be modified to adapt to different situation of our study:
+Note: the above can be easily be modified to adapt to different situation of study:
 
 $$
 \begin{alignat*}{4}
