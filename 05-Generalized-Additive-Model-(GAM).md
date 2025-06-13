@@ -1,3 +1,5 @@
+### Generalized Additive Model (GAM) ###
+
 We can think of our response $Y$ is the output of a function taking all the predictors as the input:
 
 $$
@@ -39,3 +41,6 @@ $$
 \end{alignat*}
 $$ 
 
+### Effective degrees of freedom of GAM ###
+
+In GAM, the ***effective degrees of freedom (edf)*** is analogous to the degrees of freedom of standard linear regression. If a smooth term has an edf "close to 1" in a GAM model then that term should enter linearly into the model.  Note what "close to 1" means in the GAM context, there is no hard cut off value. So it's always a good idea to accompany this numerical evaluation with a graphical one, such as a plot of the smooth.
