@@ -20,7 +20,7 @@ $$
 && Y & \sim N(f(x_1),\sigma^2I_n)&&\\
 && & &\\
 && &\text{$Y$ is the vector of response is normally distributed, which has a mean of described by an arbitrary function $f(x_1)$,}  && \\
-&& &\text{where $x_1 \in [-1,1]$ as $f(x_1)$. And in parametric regression we will estimate $f(x_1)$ instead of $\beta$'s} && \\
+&& &\text{where $x_1 \in [-1,1]$ as $f(x_1)$. And in non-parametric regression we will estimate $f(x_1)$ instead of $\beta$'s} && \\
 && &\text{As $f(x_1)$ can be of any form, to describe the shape $f(x_1)$ we will need infinite number of parameters}  && \\
 && &\text{$\sigma^2I_n$ is the variance-covariance matrix, with a constant variance $\sigma^2$ along the} && \\
 && &\text{diagonal and $0$'s covariance between the predictors}  && \\
