@@ -86,10 +86,12 @@ By pre- and post-multiplying by the inverse, we derive the identity that allows 
 $$P^{-1} \Omega (P^T)^{-1} = I$$
 
 $$
-P^{-1} \Omega (P^T)^{-1} = P^{-1}~P~~P^T~(P^T)^{-1} \\
-P^{-1} \Omega (P^T)^{-1} = I~~I \\
-$$
-
+\begin{alignat*}{4}
+&& P^{-1} \Omega (P^T)^{-1} &= P^{-1}~P~~P^T~(P^T)^{-1} &&\\
+&& &= I~~I && \\
+&& &= I && \\
+\end{alignat*}
+$$ 
 
 ## 7. Constructing the New Error Term ($v$)
 To satisfy the Gauss-Markov assumptions, we define a transformed error term $v$ using the inverse of our square root matrix:
@@ -97,7 +99,16 @@ $$v = P^{-1} \epsilon$$
 
 ### Proof of Gauss-Markov Compliance
 1. **Expectation:**
-   $$E[v] = E[P^{-1} \epsilon] = P^{-1} E[\epsilon] = P^{-1} \cdot 0 = 0$$
+
+$$
+\begin{alignat*}{4}
+&&E[v] &= E[P^{-1} \epsilon] && \\
+&&     &= P^{-1} E[\epsilon] && \\
+&&     &= P^{-1} \cdot 0 && \because E[\epsilon]=0 && \\ 
+&&     &= 0 && \\
+\end{alignat*}
+$$ 
+
 2. **Variance (The Identity Result):**
    Using the property $Var(Az) = A Var(z) A^T$:
    $$Var(v) = Var(P^{-1} \epsilon) = P^{-1} Var(\epsilon) (P^{-1})^T$$
