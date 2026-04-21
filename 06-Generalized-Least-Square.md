@@ -110,18 +110,15 @@ $$
 $$ 
 
 2. **Variance (The Identity Result):**
-   Using the property $Var(Az) = A Var(z) A^T$:
-   
-$$Var(v) = Var(P^{-1} \epsilon) = P^{-1} Var(\epsilon) (P^{-1})^T$$
 
-$$Var(v) = P^{-1} \Omega (P^T)^{-1} = I$$
+   Using the property $Var(Az) = A Var(z) A^T$:
 
 $$
 \begin{alignat*}{4}
-&&Var(v) &= Var(P^{-1} \epsilon) &&
-&& &= P^{-1} Var(\epsilon) (P^{-1})^T &&
-&& &= P^{-1} \Omega (P^{-1})^T &&
-&& &= I &&
+&&Var(v) &= Var(P^{-1} \epsilon) && \\
+&& &= P^{-1}~Var(\epsilon)~(P^{-1})^T && \\
+&& &= P^{-1}~\Omega~(P^{-1})^T && \\
+&& &= I && \\
 \end{alignat*}
 $$ 
 
