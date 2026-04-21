@@ -182,29 +182,6 @@ y_n/\sigma_n
 $$
 
 
-$$
-\begin{alignat*}{4}
-&&\tilde{y} &= P^{-1}y && \\
-&& &=  
-\begin{bmatrix} 
-1/\sigma_1 & \dots & 0 \\
-\vdots & \ddots & \vdots \\
-0 & \dots & 1/\sigma_n 
-\end{bmatrix}
-\begin{bmatrix} 
-y_1 \\
-\vdots \\
-y_n 
-\end{bmatrix}
-=
-\begin{bmatrix} 
-y_1/\sigma_1 \\
-\vdots \\
-y_n/\sigma_n 
-\end{bmatrix}
-&& \\  
-\end{alignat*}
-$$
 
 ### 9.2 Transformed Regressor Matrix ($\tilde{X}$)
 Similarly, each column in the design matrix (the intercept column of ones and all $p$ predictors) is scaled. If $X$ has $k$ columns (where $k = p + 1$):
