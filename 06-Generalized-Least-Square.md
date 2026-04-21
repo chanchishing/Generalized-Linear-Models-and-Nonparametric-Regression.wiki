@@ -124,3 +124,79 @@ $$
 
 > [!NOTE]
 > By transforming the model, the new variance-covariance matrix is the **Identity Matrix ($I$)**. This represents a trivial case of **homoscedasticity** where every observation has a constant variance of 1. This "whitened" model can now be estimated using standard OLS to produce the BLUE estimator.
+
+
+## 8. Transforming the Full Regression Model
+Once we have the transformation matrix $P^{-1}$, we apply it to every term in the original OLS equation to create a "whitened" system.
+
+### From Original to Transformed Model
+Starting with $y = X\beta + \epsilon$, we pre-multiply the entire equation by $P^{-1}$:
+
+$$P^{-1}y = P^{-1}X\beta + P^{-1}\epsilon$$
+
+We define the transformed variables as follows:
+* **Transformed Response:** $\tilde{y} = P^{-1}y$
+* **Transformed Regressors:** $\tilde{X} = P^{-1}X$
+* **Transformed Error:** $v = P^{-1}\epsilon$
+
+The new regression equation (Equation 2) is:
+
+$$\tilde{y} = \tilde{X}\beta + v$$
+
+> [!IMPORTANT]
+> Note that $\beta$ remains unchanged. It is still the same **linear parameter vector** we are trying to estimate; only the data ($y$ and $X$) and the error terms have been scaled.
+
+
+## 9. Scalar Interpretation (The Weighted Case)
+When $\Omega$ is diagonal (heteroscedasticity only), the transformation $P^{-1}$ acts as a weight for each individual observation. 
+
+### Matrix Multiplication View
+For the response vector $y$, the transformation looks like this:
+
+$$
+\tilde{y} = 
+{\begin{bmatrix} 
+1/\sigma_1 & 0 & \dots & 0 \\
+0 & 1/\sigma_2 & \dots & 0 \\
+\vdots & \vdots & \ddots & \vdots \\
+0 & 0 & \dots & 1/\sigma_n 
+\end{bmatrix}}
+{\begin{bmatrix} 
+y_1 \\
+y_2 \\
+\vdots \\
+y_n 
+\end{bmatrix}}
+=
+{\begin{bmatrix} 
+y_1/\sigma_1 \\
+y_2/\sigma_2 \\
+\vdots \\
+y_n/\sigma_n 
+\end{bmatrix}}
+$$
+
+$$
+\tilde{y} =
+{
+{\begin{bmatrix} 
+1/\sigma_1 & 0 & \dots & 0 \\
+0 & 1/\sigma_2 & \dots & 0 \\
+\vdots & \vdots & \ddots & \vdots \\
+0 & 0 & \dots & 1/\sigma_n 
+\end{bmatrix}}
+{\begin{bmatrix} 
+y_1 \\
+y_2 \\
+\vdots \\
+y_n 
+\end{bmatrix}}
+}
+=b
+$$
+
+### Resulting Intuition
+Each observation is divided by its own standard deviation $\sigma_i$. This ensures that:
+1. Observations with **large variance** (high uncertainty) are **down-weighted**.
+2. Observations with **small variance** (high precision) are **up-weighted**.
+3. In the transformed space, every observation has a standardized variance of $1$.
