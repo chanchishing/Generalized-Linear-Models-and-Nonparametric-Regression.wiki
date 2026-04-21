@@ -66,8 +66,11 @@ $$
 
 ## 6. The "Square Root" Matrix Transformation
 For every SPD matrix $\Omega$, there exists a matrix $P$ such that:
+
 $$\Omega = P P^T$$
+
 In the context of GLS, $P$ acts as the "square root" of the covariance matrix. For the diagonal case shown above, $P$ is simply the matrix of standard deviations:
+
 $$
 P = \begin{bmatrix} 
 \sigma_1 & 0 & \dots & 0 \\
@@ -79,9 +82,14 @@ $$
 
 ### The Whitening Identity
 By pre- and post-multiplying by the inverse, we derive the identity that allows us to "clean" our data:
+
 $$P^{-1} \Omega (P^T)^{-1} = I$$
 
----
+$$
+P^{-1} \Omega (P^T)^{-1} = P^{-1}~P~~P^T~(P^T)^{-1} \\
+P^{-1} \Omega (P^T)^{-1} = I~~I \\
+$$
+
 
 ## 7. Constructing the New Error Term ($v$)
 To satisfy the Gauss-Markov assumptions, we define a transformed error term $v$ using the inverse of our square root matrix:
