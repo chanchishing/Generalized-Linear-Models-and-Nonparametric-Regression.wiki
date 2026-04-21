@@ -221,8 +221,6 @@ Each observation is divided by its own standard deviation $\sigma_i$. This ensur
 3. In the transformed space, every observation has a standardized variance of $1$.
 
 
----
-
 ## 10. The GLS Estimator ($\hat{\beta}_{GLS}$)
 By applying OLS to the transformed model $\tilde{y} = \tilde{X}\beta + v$, we derive the **Generalized Least Squares Estimator**.
 
