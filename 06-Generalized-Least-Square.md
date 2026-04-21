@@ -295,5 +295,7 @@ This result demonstrates that in the transformed space, the variance is purely a
 > [!NOTE]
 > If you set $\Omega = \sigma^2 I$, the inequality becomes an equality, and both sides simplify to $\sigma^2(X^T X)^{-1}$. This confirms that GLS and OLS are identical when errors are already homoscedastic.
 
-> [!CAUTION]
-> **Real-world constraint:** In practice, $\Omega$ is rarely known. We usually estimate it using **Feasible Generalized Least Squares (FGLS)** or use **Weighted Least Squares (WLS)** as a proxy.
+#### General Theory Remark
+This derivation proves that GLS is the optimal estimator for **any** known covariance structure $\Omega$. Whether the errors are merely unequal in scale (Weighted Least Squares) or follow a complex temporal/spatial pattern (Autocorrelation), the transformation $P^{-1}$ always "whitens" the system, mapping it back to a state where OLS logic produces the most efficient results.
+
+**Real-world constraint:** In practice, $\Omega$ is rarely known. We usually estimate it using **Feasible Generalized Least Squares (FGLS)** or use **Weighted Least Squares (WLS)** as a proxy.
