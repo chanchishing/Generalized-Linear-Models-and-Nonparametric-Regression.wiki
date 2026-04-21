@@ -173,19 +173,27 @@ $$
 \begin{alignat*}{4}
 &&\tilde{y} &= P^{-1}y && \\
 && &=  
-\begin{bmatrix}
-x_{11} & x_{12} & \cdots & x_{1n} \\
-x_{21} & x_{22} & \cdots & x_{2n} \\
+\begin{bmatrix} 
+1/\sigma_1 & 0 & \dots & 0 \\
+0 & 1/\sigma_2 & \dots & 0 \\
 \vdots & \vdots & \ddots & \vdots \\
-x_{m1} & x_{m2} & \cdots & x_{mn}
+0 & 0 & \dots & 1/\sigma_n 
 \end{bmatrix}
-\begin{bmatrix}
-x_{11} & x_{12} & \cdots & x_{1n} \\
-x_{21} & x_{22} & \cdots & x_{2n} \\
-\vdots & \vdots & \ddots & \vdots \\
-x_{m1} & x_{m2} & \cdots & x_{mn}
+\begin{bmatrix} 
+y_1 \\
+y_2 \\
+\vdots \\
+y_n 
 \end{bmatrix}
-&& \\ 
+&& \\  
+&& &=  
+\begin{bmatrix} 
+y_1/\sigma_1 \\
+y_2/\sigma_2 \\
+\vdots \\
+y_n/\sigma_n 
+\end{bmatrix}
+&& \\  
 \end{alignat*}
 $$
 
@@ -211,28 +219,7 @@ $$
 
 
 
-$$
-\tilde{y} = 
-{\begin{bmatrix} 
-1/\sigma_1 & 0 & \dots & 0 \\
-0 & 1/\sigma_2 & \dots & 0 \\
-\vdots & \vdots & \ddots & \vdots \\
-0 & 0 & \dots & 1/\sigma_n 
-\end{bmatrix}}
-{\begin{bmatrix} 
-y_1 \\
-y_2 \\
-\vdots \\
-y_n 
-\end{bmatrix}}
-=
-{\begin{bmatrix} 
-y_1/\sigma_1 \\
-y_2/\sigma_2 \\
-\vdots \\
-y_n/\sigma_n 
-\end{bmatrix}}
-$$
+
 
 
 
