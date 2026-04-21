@@ -247,36 +247,6 @@ Since we defined $\Omega = PP^T$, its inverse is $\Omega^{-1} = (PP^T)^{-1} = (P
 $$\hat{\beta}_{GLS} = (X^T \Omega^{-1} X)^{-1} X^T \Omega^{-1} y$$
 
 
-### 10.2 Proof of Efficiency (BLUE)
-While the OLS estimator is unbiased, the GLS estimator is the **Best** (most efficient) because it minimizes the variance.
-
-Since we are performing OLS on the transformed model where $Var(v) = I$, the variance of the estimator simplifies from the "Sandwich" form back to the spherical form:
-
-**The Variance of GLS:**
-$$Var(\hat{\beta}_{GLS}) = (X^T \Omega^{-1} X)^{-1}$$
-
-$$
-\begin{alignat*}{4}
-&& Var(\hat{\beta}_{GLS}) &= (\tilde{X}^T \tilde{X})^{-1} && \\
-&& &= \left( (P^{-1}X)^T (P^{-1}X) \right)^{-1} && \\
-&& &= \left( X^T (P^{-1})^T P^{-1} X \right)^{-1} && \\
-&& &= \left( X^T (P^T)^{-1} P^{-1} X \right)^{-1} && \\
-&& &= (X^T \Omega^{-1} X)^{-1} && \\
-\end{alignat*}
-$$
-
-
-**The Efficiency Comparison:**
-As demonstrated in the lecture, the variance of the GLS estimator is strictly smaller than the "Sandwich" variance of the OLS estimator when $\Omega \neq \sigma^2 I$:
-$$(X^T \Omega^{-1} X)^{-1} \leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
-
-$$\therefore \text{GLS is BLUE.}$$
-
-> [!CAUTION]
-> **Real-world constraint:** In practice, $\Omega$ is rarely known. We usually estimate it using **Feasible Generalized Least Squares (FGLS)** or use **Weighted Least Squares (WLS)** as a proxy.
-
-
-
 ### 10.2 Proof of Variance Efficiency
 The derivation of the GLS variance relies on applying the standard OLS variance property to the "whitened" model. 
 
