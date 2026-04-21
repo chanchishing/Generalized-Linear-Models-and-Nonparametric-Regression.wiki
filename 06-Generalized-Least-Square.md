@@ -64,8 +64,6 @@ $$
 * **Diagonals:** Represent the unique variance for each observation $i$.
 * **Off-diagonals:** Zero, implying no correlation between different error terms.
 
----
-
 ## 6. The "Square Root" Matrix Transformation
 For every SPD matrix $\Omega$, there exists a matrix $P$ such that:
 $$\Omega = P P^T$$
