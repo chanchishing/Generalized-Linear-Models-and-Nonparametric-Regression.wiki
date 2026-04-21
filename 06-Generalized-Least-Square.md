@@ -111,8 +111,19 @@ $$
 
 2. **Variance (The Identity Result):**
    Using the property $Var(Az) = A Var(z) A^T$:
-   $$Var(v) = Var(P^{-1} \epsilon) = P^{-1} Var(\epsilon) (P^{-1})^T$$
-   $$Var(v) = P^{-1} \Omega (P^T)^{-1} = I$$
+   
+$$Var(v) = Var(P^{-1} \epsilon) = P^{-1} Var(\epsilon) (P^{-1})^T$$
+
+$$Var(v) = P^{-1} \Omega (P^T)^{-1} = I$$
+
+$$
+\begin{alignat*}{4}
+&&Var(v) &= Var(P^{-1} \epsilon) &&
+&& &= P^{-1} Var(\epsilon) (P^{-1})^T &&
+&& &= P^{-1} \Omega (P^{-1})^T &&
+&& &= I &&
+\end{alignat*}
+$$ 
 
 > [!NOTE]
 > By transforming the model, the new variance-covariance matrix is the **Identity Matrix ($I$)**. This represents a trivial case of **homoscedasticity** where every observation has a constant variance of 1. This "whitened" model can now be estimated using standard OLS to produce the BLUE estimator.
