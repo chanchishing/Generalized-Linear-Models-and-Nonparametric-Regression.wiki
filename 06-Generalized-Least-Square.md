@@ -13,7 +13,6 @@ $$y = X\beta + \epsilon$$
 * $\beta$: $k \times 1$ (Parameter vector)
 * $\epsilon$: $n \times 1$ (Error term)
 
----
 
 ## 2. Violation of Gauss-Markov Assumptions
 In standard OLS, we assume $Var(\epsilon) = \sigma^2 I$. In the GLS framework, we acknowledge that the variance-covariance matrix of the errors is more complex.
@@ -26,7 +25,6 @@ In standard OLS, we assume $Var(\epsilon) = \sigma^2 I$. In the GLS framework, w
 > [!IMPORTANT]
 > When $\Omega \neq \sigma^2 I$, we have **Heteroscedasticity**. In this state, the OLS estimator remains **unbiased** but is **no longer efficient** (it does not have the minimum variance). Therefore, OLS is **NOT BLUE** (Best Linear Unbiased Estimator).
 
----
 
 ## 3. The Efficiency Problem
 If we persist with OLS despite the complex error structure, the OLS estimator is:
