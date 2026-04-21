@@ -199,6 +199,35 @@ $$
 &&\tilde{y} &= P^{-1}y && \\
 && &=  
 \begin{bmatrix} 
+1/\sigma_1 & 0 & \dots & 0 \\
+0 & 1/\sigma_2 & \dots & 0 \\
+\vdots & \vdots & \ddots & \vdots \\
+0 & 0 & \dots & 1/\sigma_n 
+\end{bmatrix}
+\begin{bmatrix} 
+y_1 \\
+y_2 \\
+\vdots \\
+y_n 
+\end{bmatrix}
+&& \\  
+&& &=  
+\begin{bmatrix} 
+y_1/\sigma_1 \\
+y_2/\sigma_2 \\
+\vdots \\
+y_n/\sigma_n 
+\end{bmatrix}
+&& \\  
+\end{alignat*}
+$$
+
+
+$$
+\begin{alignat*}{4}
+&&\tilde{y} &= P^{-1}y && \\
+&& &=  
+\begin{bmatrix} 
 1/\sigma_1 & \dots & 0 \\
 \vdots & \ddots & \vdots \\
 0 & \dots & 1/\sigma_n 
@@ -244,6 +273,13 @@ $$
 && \\  
 \end{alignat*}
 $$
+
+### Resulting Intuition
+Each observation is divided by its own standard deviation $\sigma_i$. This ensures that:
+1. Observations with **large variance** (high uncertainty) are **down-weighted**.
+2. Observations with **small variance** (high precision) are **up-weighted**.
+3. In the transformed space, every observation has a standardized variance of $1$.
+
 
 ---
 
