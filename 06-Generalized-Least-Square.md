@@ -226,6 +226,9 @@ By applying OLS to the transformed model $\tilde{y} = \tilde{X}\beta + v$, we de
 
 ### 10.1 Derivation via Substitution
 Starting with the OLS formula for transformed data:
+
+$$\hat{\beta}_{OLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
+
 $$\hat{\beta}_{GLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
 
 Substituting $\tilde{X} = P^{-1}X$ and $\tilde{y} = P^{-1}y$:
