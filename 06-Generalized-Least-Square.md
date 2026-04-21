@@ -222,21 +222,30 @@ Each observation is divided by its own standard deviation $\sigma_i$. This ensur
 
 
 ## 10. The GLS Estimator ($\hat{\beta}_{GLS}$)
-By applying OLS to the transformed model $\tilde{y} = \tilde{X}\beta + v$, we derive the **Generalized Least Squares Estimator**.
+As $Var(v)$ is $I$, we can applying OLS to the transformed model $\tilde{y} = \tilde{X}\beta + v$, we derive the **Generalized Least Squares Estimator**.
 
 ### 10.1 Derivation via Substitution
 Starting with the OLS formula for transformed data:
 
-$$\hat{\beta}_{OLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
+
+$$\hat{\beta}_{OLS} = (X^TX)^{-1}X^T y $$
 
 $$\hat{\beta}_{GLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
 
 Substituting $\tilde{X} = P^{-1}X$ and $\tilde{y} = P^{-1}y$:
-$$\hat{\beta}_{GLS} = ((P^{-1}X)^T (P^{-1}X))^{-1} (P^{-1}X)^T (P^{-1}y)$$
-$$\hat{\beta}_{GLS} = (X^T (P^T)^{-1} P^{-1} X)^{-1} X^T (P^T)^{-1} P^{-1} y$$
 
-Since $\Omega^{-1} = (P P^T)^{-1} = (P^T)^{-1} P^{-1}$, we arrive at **Equation 3**:
+$$
+\begin{aligned}
+\hat{\beta}_{GLS} &= \left( (P^{-1}X)^T (P^{-1}X) \right)^{-1} (P^{-1}X)^T (P^{-1}y) \\
+&= \left( X^T (P^{-1})^T P^{-1} X \right)^{-1} X^T (P^{-1})^T P^{-1} y \\
+&= \left( X^T (P^T)^{-1} P^{-1} X \right)^{-1} X^T (P^T)^{-1} P^{-1} y
+\end{aligned}
+$$
+
+Since we defined $\Omega = PP^T$, its inverse is $\Omega^{-1} = (PP^T)^{-1} = (P^T)^{-1} P^{-1}$. Substituting this into the equation above yields **Equation 3**:
+
 $$\hat{\beta}_{GLS} = (X^T \Omega^{-1} X)^{-1} X^T \Omega^{-1} y$$
+
 
 ### 10.2 Proof of Efficiency (BLUE)
 While the OLS estimator is unbiased, the GLS estimator is the **Best** (most efficient) because it minimizes the variance.
