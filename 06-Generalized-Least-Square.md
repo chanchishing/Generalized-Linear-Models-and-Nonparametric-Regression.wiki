@@ -186,3 +186,92 @@ Each observation is divided by its own standard deviation $\sigma_i$. This ensur
 1. Observations with **large variance** (high uncertainty) are **down-weighted**.
 2. Observations with **small variance** (high precision) are **up-weighted**.
 3. In the transformed space, every observation has a standardized variance of $1$.
+
+
+## 9. Scalar Interpretation: The Weighted Case
+When $\Omega$ is diagonal (Heteroscedasticity), the transformation $P^{-1}$ acts as a weight for each individual observation. This is the foundation of **Weighted Least Squares (WLS)**.
+
+### 9.1 Transformed Response Vector ($\tilde{y}$)
+Applying $P^{-1}$ to the response vector $y$ scales each observation by its precision (the inverse of its standard deviation):
+
+$$
+\begin{alignat*}{4}
+&&\tilde{y} &= P^{-1}y && \\
+&& &=  
+\begin{bmatrix} 
+1/\sigma_1 & \dots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \dots & 1/\sigma_n 
+\end{bmatrix}
+\begin{bmatrix} 
+y_1 \\
+\vdots \\
+y_n 
+\end{bmatrix}
+=
+\begin{bmatrix} 
+y_1/\sigma_1 \\
+\vdots \\
+y_n/\sigma_n 
+\end{bmatrix}
+&& \\  
+\end{alignat*}
+$$
+
+### 9.2 Transformed Regressor Matrix ($\tilde{X}$)
+Similarly, each column in the design matrix (including the intercept column of ones) is scaled:
+
+$$
+\begin{alignat*}{4}
+&&\tilde{X} &= P^{-1}X && \\
+&& &=  
+\begin{bmatrix} 
+1/\sigma_1 & \dots & 0 \\
+\vdots & \ddots & \vdots \\
+0 & \dots & 1/\sigma_n 
+\end{bmatrix}
+\begin{bmatrix} 
+1 & x_1 \\
+\vdots & \vdots \\
+1 & x_n 
+\end{bmatrix}
+=
+\begin{bmatrix} 
+1/\sigma_1 & x_1/\sigma_1 \\
+\vdots & \vdots \\
+1/\sigma_n & x_n/\sigma_n 
+\end{bmatrix}
+&& \\  
+\end{alignat*}
+$$
+
+---
+
+## 10. The GLS Estimator ($\hat{\beta}_{GLS}$)
+By applying OLS to the transformed model $\tilde{y} = \tilde{X}\beta + v$, we derive the **Generalized Least Squares Estimator**.
+
+### 10.1 Derivation via Substitution
+Starting with the OLS formula for transformed data:
+$$\hat{\beta}_{GLS} = (\tilde{X}^T \tilde{X})^{-1} \tilde{X}^T \tilde{y}$$
+
+Substituting $\tilde{X} = P^{-1}X$ and $\tilde{y} = P^{-1}y$:
+$$\hat{\beta}_{GLS} = ((P^{-1}X)^T (P^{-1}X))^{-1} (P^{-1}X)^T (P^{-1}y)$$
+$$\hat{\beta}_{GLS} = (X^T (P^T)^{-1} P^{-1} X)^{-1} X^T (P^T)^{-1} P^{-1} y$$
+
+Since $\Omega^{-1} = (P P^T)^{-1} = (P^T)^{-1} P^{-1}$, we arrive at **Equation 3**:
+$$\hat{\beta}_{GLS} = (X^T \Omega^{-1} X)^{-1} X^T \Omega^{-1} y$$
+
+### 10.2 Proof of Efficiency (BLUE)
+While the OLS estimator is unbiased, the GLS estimator is the **Best** (most efficient) because it minimizes the variance.
+
+**The Variance of GLS:**
+$$Var(\hat{\beta}_{GLS}) = (X^T \Omega^{-1} X)^{-1}$$
+
+**The Efficiency Comparison:**
+As demonstrated in the lecture, the variance of the GLS estimator is strictly smaller than the "Sandwich" variance of the OLS estimator when $\Omega \neq \sigma^2 I$:
+$$(X^T \Omega^{-1} X)^{-1} \leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
+
+$$\therefore \text{GLS is BLUE.}$$
+
+> [!CAUTION]
+> **Real-world constraint:** In practice, $\Omega$ is rarely known. We usually estimate it using **Feasible Generalized Least Squares (FGLS)** or use **Weighted Least Squares (WLS)** as a proxy.
