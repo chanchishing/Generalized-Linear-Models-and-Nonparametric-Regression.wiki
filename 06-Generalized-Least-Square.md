@@ -35,7 +35,6 @@ $$Var(\hat{\beta}_{OLS}) = (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
 
 Because this variance is larger than the optimized GLS variance, we need a transformation to restore efficiency.
 
----
 
 ## 4. The Transformation Strategy
 To regain **BLUE** status, we must transform the model so the new error term satisfies the classical assumptions.
