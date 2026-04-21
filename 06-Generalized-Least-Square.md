@@ -23,7 +23,7 @@ In standard OLS, we assume $Var(\epsilon) = \sigma^2 I$. In the GLS framework, w
 * **The Condition:** $\Omega \neq \sigma^2 I$
 
 > [!IMPORTANT]
-> When $\Omega \neq \sigma^2 I$, we have **Heteroscedasticity**. In this state, the OLS estimator remains **unbiased** but is **no longer efficient** (it does not have the minimum variance). Therefore, OLS is **NOT BLUE** (Best Linear Unbiased Estimator).
+> When $\Omega \neq \sigma^2 I$, the model exhibits **Heteroscedasticity** (non-constant variance) and/or **Autocorrelation** (correlated errors). In either state, the OLS estimator remains **unbiased** but is **no longer efficient**. Therefore, OLS is **NOT BLUE** (Best Linear Unbiased Estimator).
 
 
 ## 3. The Efficiency Problem
@@ -311,7 +311,15 @@ $$
 ### 10.3 Understanding the GLS Efficiency Inequality
 The core claim of GLS is the inequality:
 
-$$(X^T \Omega^{-1} X)^{-1} \leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
+$$
+\begin{alignat*}{4}
+&&Var(\beta_{GLS}) &\leq Var(\beta_{OLS})  && \\
+&&(X^T \Omega^{-1} X)^{-1} &\leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}&& \\
+\end{alignat*}
+$$
+
+**The Efficiency Comparison:**
+The variance of the GLS estimator is strictly smaller than the "Sandwich" variance of the OLS estimator when $\Omega \neq \sigma^2 I$:
 
 #### Why the Inequality Holds
 1. **The Gauss-Markov Requirement:** The Gauss-Markov theorem proves that OLS is only BLUE when the error covariance is $\sigma^2 I$. 
@@ -320,15 +328,8 @@ $$(X^T \Omega^{-1} X)^{-1} \leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
 
 This result demonstrates that in the transformed space, the variance is purely a function of the information matrix $X^T \Omega^{-1} X$. By weighting the observations by their precision ($\Omega^{-1}$), we achieve the lowest possible variance for a linear unbiased estimator.
 
-
-
 > [!NOTE]
 > If you set $\Omega = \sigma^2 I$, the inequality becomes an equality, and both sides simplify to $\sigma^2(X^T X)^{-1}$. This confirms that GLS and OLS are identical when errors are already homoscedastic.
-
-**The Efficiency Comparison:**
-As demonstrated in the lecture, the variance of the GLS estimator is strictly smaller than the "Sandwich" variance of the OLS estimator when $\Omega \neq \sigma^2 I$:
-
-$$\therefore \text{GLS is BLUE.}$$
 
 > [!CAUTION]
 > **Real-world constraint:** In practice, $\Omega$ is rarely known. We usually estimate it using **Feasible Generalized Least Squares (FGLS)** or use **Weighted Least Squares (WLS)** as a proxy.
