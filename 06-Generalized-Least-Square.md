@@ -248,7 +248,7 @@ y_n/\sigma_n
 $$
 
 ### 9.2 Transformed Regressor Matrix ($\tilde{X}$)
-Similarly, each column in the design matrix (including the intercept column of ones) is scaled:
+Similarly, each column in the design matrix (the intercept column of ones and all $p$ predictors) is scaled. If $X$ has $k$ columns (where $k = p + 1$):
 
 $$
 \begin{alignat*}{4}
@@ -260,19 +260,23 @@ $$
 0 & \dots & 1/\sigma_n 
 \end{bmatrix}
 \begin{bmatrix} 
-1 & x_1 \\
-\vdots & \vdots \\
-1 & x_n 
+1 & x_{1,1} & \dots & x_{1,p} \\
+\vdots & \vdots & \ddots & \vdots \\
+1 & x_{n,1} & \dots & x_{n,p} \\
 \end{bmatrix}
-=
+&& \\  
+&& &=  
 \begin{bmatrix} 
-1/\sigma_1 & x_1/\sigma_1 \\
-\vdots & \vdots \\
-1/\sigma_n & x_n/\sigma_n 
+1/\sigma_1 & x_{1,1}/\sigma_1 & \dots & x_{1,p}/\sigma_1 \\
+\vdots & \vdots & \ddots & \vdots \\
+1/\sigma_n & x_{n,1}/\sigma_n & \dots & x_{n,p}/\sigma_n 
 \end{bmatrix}
 && \\  
 \end{alignat*}
 $$
+
+> [!TIP]
+> Notice that the "Intercept" column is no longer composed of constants ($1$s). It is now $1/\sigma_i$. This is a common point of confusion: in the transformed GLS model, the regression often passes through the origin because the explicit constant has been transformed into a variable.
 
 ### Resulting Intuition
 Each observation is divided by its own standard deviation $\sigma_i$. This ensures that:
