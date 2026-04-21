@@ -253,6 +253,19 @@ While the OLS estimator is unbiased, the GLS estimator is the **Best** (most eff
 **The Variance of GLS:**
 $$Var(\hat{\beta}_{GLS}) = (X^T \Omega^{-1} X)^{-1}$$
 
+Since we are performing OLS on the transformed model where $Var(v) = I$, the variance of the estimator simplifies from the "Sandwich" form back to the spherical form:
+
+$$
+\begin{alignat*}{4}
+&& Var(\hat{\beta}_{GLS}) &= (\tilde{X}^T \tilde{X})^{-1} && \\
+&& &= \left( (P^{-1}X)^T (P^{-1}X) \right)^{-1} && \\
+&& &= \left( X^T (P^{-1})^T P^{-1} X \right)^{-1} && \\
+&& &= \left( X^T (P^T)^{-1} P^{-1} X \right)^{-1} && \\
+&& &= (X^T \Omega^{-1} X)^{-1} && \\
+\end{alignat*}
+$$
+
+
 **The Efficiency Comparison:**
 As demonstrated in the lecture, the variance of the GLS estimator is strictly smaller than the "Sandwich" variance of the OLS estimator when $\Omega \neq \sigma^2 I$:
 $$(X^T \Omega^{-1} X)^{-1} \leq (X^T X)^{-1} X^T \Omega X (X^T X)^{-1}$$
