@@ -10,4 +10,4 @@ Welcome to the Generalized-Linear-Models-and-Nonparametric-Regression wiki!
 
 [05 Generalized Additive Model (GAM)](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/05-Generalized-Additive-Model-(GAM))
 
-[06 Generalized Least Square (GLS)](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/05-Generalized-Additive-Model-(GLS))
+[06 Generalized Least Square (GLS)](https://github.com/chanchishing/Generalized-Linear-Models-and-Nonparametric-Regression/wiki/06-Generalized-Least-Square)
